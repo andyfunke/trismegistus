@@ -1,20 +1,16 @@
 ---
 name: trismegistus
-description: Use when asked for Trismegistus, bidirectional recursive correspondence, or an independent check of what survived a transformation from a source to a result. Works from plain artifacts or a prior comparison ledger.
+description: Use for Trismegistus, recursive code lowering, or software construction from obligations with upward counterexamples and selective repair. Start from a requirement, specification, pseudocode or existing implementation.
 ---
 
 # Trismegistus
 
-Read `references/trismegistus.md`. Default to comparison and proposed fixes. Respect the requested scope and change authority.
+Read `references/trismegistus.md`. Begin from a software obligation. A prior implementation is optional.
 
-1. **Activate hashkeys before reasoning.** Capture inputs, load the parent snapshot or start a fresh ledger, verify pinned evidence and reuse existing keys. Use `scripts/trismegistus_hash.py` for key, revision and receipt hashes. When unavailable use provisional `UNHASHED` references. Never invent digests.
-2. **Identify A and B.** What is authoritative? What was derived from it? If one is missing, ask for the missing side unless explicitly asked to build it. Pin what must survive, allowed variation, evidence standard and work bound.
-3. **Descend from A.** Extract obligations including conditions, exceptions and combinations. Freeze the expected account.
-4. **Ascend from B alone.** Use a fresh reader or isolated context when available and authorized. Withhold A, expectations, findings and revealing backlinks. Keep the private crosswalk with the coordinator. Freeze the answer before comparison. If already exposed, label the result a self-check and leave required independence unresolved. Never simulate a separate reader and claim independence.
-5. **Compare both ways.** Account for each obligation and every extra behavior. Report missing evidence separately from contradiction. Give a concrete discriminating case where possible. A passing test only supports the behavior exercised.
-6. **Recheck affected work.** With authority, repair the smallest responsible unit, retain the old evidence and revisit dependent boundaries. Stop at the declared limit or unresolved blocker. Report the reason.
-7. **Lead with the differences.** Show intended meaning, recovered meaning, verdict, evidence and next action. Put the index and receipts alongside the result. Verify exact-key lookup from index to node to receipt associations and back, including earlier passes.
-
-## Starting without prior work
-
-Use only this skill and the supplied evidence. Start a local ledger as described in the bundled specification. A prior registry is optional. If asked to draft B, preserve it as a separate candidate and disclose the drafter's exposure to A. Never claim a blind reconstruction from that same context. If only B is supplied, report the reconstructed claims and leave correspondence open until A is available.
+1. Activate hashkeys before reasoning. Capture the source and create or inherit the ledger. Pin keys and revisions in the index, node records and receipt associations. Use `scripts/trismegistus_hash.py` or equivalent. Mark temporary IDs UNHASHED if unavailable.
+2. Establish the requested endpoint, root promise, target, permissions, examples, adverse cases and finite shared allowance. Respect design-only and review-only requests.
+3. Lower into bounded child assignments. Name each parent’s remaining integration check. Share required interfaces. Keep ownership, dependency and change authority separate.
+4. Write the requested artifacts. For implementation work produce code and tests, execute available checks and capture observations. Report unexecuted checks explicitly.
+5. Return evidence or a counterexample upward. Try to satisfy every child while violating the parent. When that succeeds, repair the decomposition. Distinguish a defective test, crossing, implementation, assignment and ambiguous goal. Never silently redefine the user's requirement.
+6. Send the smallest permitted correction down. Reopen affected readers, watched absences, joins and alternatives. Preserve supported results and each caller's continuation. Recheck the assembled root on current revisions.
+7. Return the artifacts, verification scope, evidence index and stop reason. An empty queue or exhausted allowance cannot establish fulfillment.

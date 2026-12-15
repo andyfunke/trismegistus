@@ -1,56 +1,35 @@
 # Trismegistus
 
-Bidirectional Recursive Correspondence Algorithm (BRCA) · v0.3.0 · proposed specification
-
 > That which is derived from above must be independently recoverable from below.
 
-Start with **A**, the governing material, and **B**, the artifact produced from it. Derive what A requires (descent), reconstruct what B actually says or does (ascent), then compare the two accounts (correspondence). Return the differences first. Preserve the evidence separately. If only one artifact exists, identify the missing side. Never invent a second artifact and present it as independent evidence.
+**Trismegistus is a code lowering operator.** Give it a software requirement and a target. It breaks the required behavior into implementable obligations, writes code and tests, then uses evidence from the running parts to check the assembled program. A child can also demonstrate that the parent assigned the wrong work.
 
-## Try it in a minute
+You can start with a single requirement. Existing code, pseudocode, tests and a prior ledger are optional.
 
-You asked someone to turn a retention policy into an engineering ticket.
+> Trismegistus, lower this requirement into Python and tests. Compute a shared answer once. Resume each waiting caller exactly once at its saved stage. Show a case where every local test passes and the assembled program still fails. Repair the responsible layer.
 
-| Input | Text |
-|---|---|
-| A · Policy | Delete each file 30 days after its case closes. |
-| B · Ticket | Delete each file 30 days after upload. |
+## Why recurse upward?
 
-Give a fresh reader **only B**. Ask “What event starts the timer, and how long does it run?” Record the answer before showing A. A reviewer who has already read both can still demonstrate the comparison, but must label it a self-check.
+P is waiting at stage A. Q is waiting at stage F. The parent asks one worker to compute an answer and another to deliver it twice.
 
-| Check | Required by A | Recovered from B | Verdict |
-|---|---|---|---|
-| Action | Delete each file | Delete each file | Matches |
-| Delay | 30 days | 30 days | Matches |
-| Trigger | Case closes | File uploaded | Contradiction |
+| Effective resumptions | Two deliveries? | Each caller at its own stage? |
+|---|---|---|
+| P at A, Q at F | Yes | Yes |
+| Q at F, P at A | Yes | Yes |
+| P at A, P at A | Yes | No, Q never resumed |
+| P at F, Q at A | Yes | No, stages were swapped |
 
-**Why it matters.** Upload a file on day 0 and close the case on day 60. The ticket deletes it on day 30. The policy says day 90. The ticket can be perfectly clear and still be wrong.
+Both workers can fulfill their assignments while the program violates its promise. The duplicate trace travels back to the parent. The parent must require a match between the expected waiters and the actual resumptions. That corrected obligation goes back down to the interface, tests and delivery code. The answer computation stays intact.
 
-**Next step.** Replace “after upload” with “after its case closes.” Repeat the check on the revised ticket. If code was written from the old ticket, check ticket → code too. That is the recursive part.
+**Down** go bounded assignments. **Up** come implementations, observations and counterexamples. **Across** go the exact results and assumptions other components rely on. Builders share interfaces throughout.
 
-## Run a comparison from scratch
+## 1. Start from a software obligation
 
-1. **Supply the source and the result.** Label them A and B. Specify what matters, such as dates, exceptions or observable behavior. No existing ledger is required.
-2. **Reconstruct B in isolation.** Give a fresh reader only B. Ask them to state its rules and quote the evidence for each. Record their answer before revealing A. If the reader already saw A, report a self-check.
-3. **Compare in both directions.** Which requirements disappeared or changed? What did B add without support? Give a concrete example of each consequential difference.
-4. **Recheck the affected part.** With permission, correct B and repeat the comparison. Keep earlier findings so a later change cannot silently reintroduce the same error.
+Version 0.4.0 · Bidirectional recursion for code lowering
 
-For a chain such as policy → ticket → code, check each adjacent pair and compare the final behavior against the original policy. This catches changes that accumulate across several small edits.
+Activate §2 before interpreting the input. Name the root promise, target language or repository, requested endpoint, allowed effects, acceptance examples, adverse cases, change authority and finite budget. Follow the user's requested endpoint. For implementation work, produce code and tests. Stop at interfaces, test design or pseudocode if requested. Existing code is a starting revision.
 
-**Only have A?** Ask for a candidate explicitly, for example “Draft a ticket from this policy, then run Trismegistus on the pair.” Preserve the draft separately. The person who drafted it has seen A and cannot supply a blind reconstruction.
-
-### Evidence and handoff
-
-On a first run create a ledger with a source receipt, candidate receipt and named snapshot. Record the expected claims and reconstructed claims separately. Store each finding with its exact references, evidence, reader exposure, verdict and next check. For a small comparison one appendix can hold all of these. No external registry or service is required.
-
-Use a single coordinator ledger. Each handoff names the parent snapshot, source and candidate revision pairs, predicate revisions, evidence references, open findings, permitted actions and remaining budget. Import existing keys unchanged. Keep the blind packet separate as described in §3.
-
-Return each discrepancy with its own key, affected source and candidate references, reconstructed claim, evidence, consequence, disposition and next check. Map a correction to a new candidate revision. A clean comparison establishes correspondence only for the tested scope.
-
-## 1. Contract
-
-Given an authoritative claim and a lower-level representation, determine which obligations survive translation, which behaviors the translation adds, and what remains unknown. Apply the same comparison recursively to affected boundaries. A boundary may connect a policy to requirements, requirements to code, code to observed behavior, or a source to a reduction.
-
-Declare the governing source and authority, scope, levels, observable predicates, allowed variation, evidence standard, independence requirement, permitted repairs and finite work bounds. Identify the root and the candidate separately. Freeze this contract for the pass. Changing it requires authorization and a new snapshot.
+Distinguish **contains** (where a responsibility belongs), **depends on** (what can invalidate a judgment) and **may change** (who controls a decision). One builder can perform all roles. Record self-review. Shared interfaces are necessary. Independent review is optional unless required by the contract.
 
 ## 2. Activate hashkeys before traversal
 
@@ -88,69 +67,64 @@ python3 scripts/trismegistus_hash.py revision claim.json
 
 The first command returns `demo:a3496f998d659bf8fd3e`. Supply your own files for the other two or use `-` for standard input. For example, a claim payload can be `{"rule":"Reject expired links even for owners."}`. Do not normalize captured bytes. Reject duplicate JSON keys and ambiguous numeric representations in revision inputs. Existing valid v0.2 payloads retain their digest. Preserve the original serialization label on historical records. Verify imported bytes before reusing any decision.
 
-## 3. Traverse the boundary
+## 3. Lower the promise into code
 
-### Descent
+1. **Assign.** For each obligation record owner, scope, inputs, permitted effects, assumptions, consumers, positive and adverse cases, and an observable acceptance condition. Keep responsibility for the assembled outcome at the parent. Split again only where a separate decision, interface or check is useful.
+2. **Design the join.** Identify which guarantees must hold together, what must cross each interface and who verifies that relationship. Ask whether every child could satisfy its assignment while the parent fails. Preserve any such witness and revise the split before repeating implementation work.
+3. **Implement.** At a decidable leaf, derive concrete inputs and expected outputs, choose the representation, write the procedure and tests, and execute them when possible. Use pseudocode or an intermediate representation where it clarifies a difficult step. Keep expected behavior grounded in the governing obligation. Separate an unexecuted test from observed results.
+4. **Return.** Capture raw traces first. Identify the exact code, test, inputs, environment and revisions used. Separate the claim, observation, judgment and decision. Return a supported guarantee, a counterexample or the missing observation. Include affected consumers and saved continuations.
+5. **Integrate.** Exercise the actual crossings and user-visible result. Establish why assumptions A, child guarantees G and join conditions J together imply the parent promise P, written `A ∧ G ∧ J ⇒ P`. Check A is reachable. Demand a valid case and an adverse challenge on compatible revisions. State what was tested and what was proved.
 
-For each governing obligation, derive the smallest independently checkable lower-level conditions. Preserve quantifiers, exceptions, exclusions, units and interactions. Record how the children jointly satisfy the parent, including whether alternatives are permitted. A conjunction cannot be discharged by a single passing example. Register each expected condition and its source before inspecting the reconstruction.
+For alternatives, check the chosen path is authorized and cover every selectable path required by the promise. Shared work requires equivalent questions and compatible scope, permission and evidence. Preserve a separate continuation per request. Circular dependencies require independent grounding or justified induction.
 
-### Ascent
+## 4. Return a counterexample to the right layer
 
-Prepare a separate packet of lower-level artifacts, observations, scope and neutral evaluation instructions. Withhold the intended parent, expected conditions, prior verdicts and revealing labels or backlinks. Use opaque packet IDs with a private crosswalk to pinned records. Preserve intrinsic evidence and disclose any embedded hints. Freeze the reconstruction before revealing the expected account.
-
-Reconstruct the strongest claims warranted by the evidence. Distinguish specified, implemented, tested and observed behavior. Record unsupported regions and unexpected behavior. Use fresh readers or isolated contexts where possible. Record shared sources and exposure. A reader who already knows the parent performs a self-check. If independence is required, that check alone cannot close the boundary.
-
-### Correspondence
-
-Compare both directions under the declared predicates. For every expected condition find support or a counterexample. For every reconstructed behavior find authority or classify the addition. Permit many-to-many mappings. Test joint behavior after local matches.
-
-| Finding | Action |
+| Observation | Next action |
 |---|---|
-| Supported | Retain the exact evidence and scope of support. |
-| Missing support | Seek a discriminating observation or restore the omitted condition. |
-| Contradiction | Preserve the counterexample and identify the responsible boundary. |
-| Additional behavior | Determine whether the contract permits it. Escalate an undecided policy question. |
-| Ambiguous or contaminated evidence | Record the limitation and request a clean or more precise check. |
+| Code violates a sound assignment | Repair the implementation and keep the failing test. |
+| A test accepts a forbidden result or rejects a valid one | Preserve the old observation and correct the test against the promise. |
+| Identity, units or timing are lost across an interface | Revise the crossing with its consumers and exercise it end to end. |
+| All child assignments hold while the parent fails | Return the witness to the parent. Revise the decomposition and lower the missing relationship. |
+| Competing interpretations change the outcome | Preserve both cases and ask the authority over the goal. Keep that decision open. |
+| Evidence is missing or unattributable | Seek the smallest discriminating observation. Record uncertainty. |
 
-Do not rewrite the governing claim to fit the candidate. Agreement establishes correspondence only within the tested scope. Both accounts may inherit the same error.
+Choose the lowest boundary able to explain and correct the failure. A builder can challenge an assignment. Only the authorized owner can change the governing goal.
 
-## 4. Recur and stop
+## 5. Reopen affected work and finish
+
+Track actual reads and assumptions for accepted, rejected and deferred choices. When a conclusion depends on absence, record the source, matching rule and covered interval. A new matching record can invalidate the conclusion. Follow changed premises through readers, alternatives, consumers and joins until no more stale judgments appear. Rediscover dependencies on changed branches. Widen review if coverage is incomplete.
+
+A changed shared answer reopens both callers. A changed saved stage for Q reopens Q and the join. Preserve unrelated results with current support. Resume each caller at its own pending decision. Recompose the root on a common current snapshot.
 
 ```text
-open or initialize registry, verify inputs, freeze contract
-queue declared boundaries from root to leaves
-while work remains and budget allows:
-    select an affected boundary and pin its inputs
-    descend to expected conditions
-    reconstruct independently from lower evidence and freeze the receipt
-    compare both ways and evaluate composition
-    append findings, evidence and dispositions
-    if a finer check can distinguish competing explanations:
-        enqueue that smaller scope and defer its dependent judgment
-    else if an authorized repair is possible:
-        record a new candidate revision and invalidate affected judgments
-        enqueue changed boundaries and their dependent ancestors
-    else:
-        retain supported results and record any unresolved residual
-    detect repeated states using input revisions and outstanding findings
-verify reverse links, current evidence and root composition
-return effective snapshot, candidate changes, status and next action
+capture inputs and freeze the root obligation
+while pending work and shared allowance remain:
+    choose an obligation and charge the shared budget
+    split it and retain its join, or implement and test the leaf
+    send observations or counterexamples to the responsible owner
+    check ready joins and resume each waiting consumer
+    after a permitted change, reopen affected decisions and lower again
+    stop on a confirmed cycle or lack of progress
+verify the assembled root and repeat the freshness check
+return code, tests, evidence, open decisions and stop reason
 ```
 
-At a leaf, use a direct observation, domain oracle or authorized judgment. A missing oracle leaves a residual. Reuse unchanged results only while their predicates, evidence and assumptions remain current. Recheck ancestors after a child closes. Stop a repeated unresolved state as stagnation, or a cycle as oscillation. A time or iteration bound yields a bounded handoff. Broken evidence chains block certification. Converge only when every required boundary and the composed root pass, all additions have dispositions and the required independence and integrity checks hold.
+Charge splits, attempts and resumptions to the same finite allowance. Bound individual operations. Accept only at the named scope when decomposition, local behavior, joins and the root have current support, no defeating observation remains and a final dependency sweep finds no required stale decision. An empty queue alone proves nothing.
 
-## 5. Use case and handoff
+Distinguish failure, blocked authority, unknown evidence, broken provenance, stagnation, oscillation and budget stop. Compare meanings and unresolved decisions across passes, ignoring cosmetic revision changes. Preserve the last supported snapshot, mark stale claims, and hand off remaining obligations and continuations.
 
-Suppose an implementation returns success for the owner before checking expiry. The existing suite checks only expired links belonging to someone else.
+### Lowering the delivery check
 
-| Descent | Ascent from supplied example | Correspondence |
-|---|---|---|
-| Expired non-owner link must fail | The example test expects rejection. | Test intent matches. Execution remains unverified. |
-| Expired owner link must fail | The owner branch returns success. | Contradiction in implementation and missing test coverage. |
+Freeze eligible waiters when the answer is committed for this example. Compare effective resumptions, including request occurrence and answer revision. A delivery retry may cause several messages with only one actual effect. The checker below consumes observed effects.
 
-Reopen the owner branch and its expiry test. With authority to repair, check expiry before granting owner access, then evaluate expired and valid links for both roles against the applicable policy. Repeat ascent from the changed artifacts and recheck the parent. Without execution evidence, leave runtime behavior open.
+```python
+from collections import Counter
 
-Return the artifact separately from a ledger containing the snapshot, keyed index, input and exposure manifests, expected and reconstructed claims, pinned correspondence in both directions, receipts, decisions, residuals, stop reason and next discriminating check.
+def fulfilled(expected, observed):
+    return Counter(expected) == Counter(observed)
+```
+
+A count hides substitutions. A set hides extra duplicates. This check assumes a trustworthy trace. It cannot establish crash recovery, durable effects or correct handling of late arrivals. Specify those policies and test them separately when required.
 
 ### Worked lookup across two passes
 
@@ -187,10 +161,8 @@ The first pass extracted the rule. The second lowered it to a test. A later prop
 
 ## 6. Maintenance checks
 
-A revision of this operator should pass these cases.
-
-- Rename a section. Exact-key lookup still finds the selected node and all referring entries.
-- Replace a receipt under an unchanged locator. Digest verification fails and dependent decisions reopen.
-- Remove the owner exception during compression. The original capture remains reachable and the missing distinction is reported.
-- Reveal the expected answer to the ascent reader. The run reports exposure and withholds independent certification.
-- Exhaust the budget with a contradiction open. The handoff preserves the counterexample and the last effective snapshot.
+- Begin with a requirement alone. Produce the requested code and tests without requesting an existing implementation.
+- Reproduce both valid orders, the duplicate, the stage swap, an extra consumption and a stale revision.
+- Replace one shared premise. Check all consumers and retain unrelated evidence.
+- Change a watched absence and verify the previously accepted judgment reopens.
+- Preserve a parent's counterexample when the budget expires. Never report unexecuted checks as passing.
