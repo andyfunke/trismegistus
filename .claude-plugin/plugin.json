@@ -1,7 +1,7 @@
 {
   "name": "trismegistus",
-  "version": "0.2.0",
-  "description": "Compare a source with its derivative by reconstructing the result independently. Includes Triple Hecate for combined workflows.",
+  "version": "0.3.0",
+  "description": "Compare a source with its derivative by reconstructing the result independently. Trace changed, missing and added claims using a self-contained evidence ledger.",
   "author": {
     "name": "andyfunke"
   },

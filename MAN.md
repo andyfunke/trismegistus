@@ -10,8 +10,8 @@
 
 **Read the result** as a table of intended meaning, recovered meaning, evidence, verdict and next action. Keep the searchable ledger alongside it. Recheck changed passages and dependent conclusions.
 
-**Only have A?** Ask Triple Hecate to develop B first.
+**Only have A?** Explicitly request a draft of B first. Save that draft separately. Use a fresh reader for the reverse pass.
 
-> Use Triple Hecate to expand this brief into a spec. Then use Trismegistus to compare the spec with the brief. Propose repairs and leave the original untouched.
+**First run?** Start with an empty ledger. Record A, B, their keys, the reader's answer and each finding. Keep it for future comparisons. The optional hashing helper is included in the skill.
 
-[Worked example](README.md#try-it-in-a-minute) · [Operator specification](trismegistus.md) · [Triple Hecate manual](https://github.com/andyfunke/triple-hecate/blob/main/MAN.md)
+[Worked example](README.md#try-it-in-a-minute) · [Operator specification](trismegistus.md)

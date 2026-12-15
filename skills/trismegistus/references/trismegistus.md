@@ -1,6 +1,6 @@
 # Trismegistus
 
-Bidirectional Recursive Correspondence Algorithm (BRCA) · v0.2.0 · proposed specification
+Bidirectional Recursive Correspondence Algorithm (BRCA) · v0.3.0 · proposed specification
 
 > That which is derived from above must be independently recoverable from below.
 
@@ -27,23 +27,24 @@ Give a fresh reader **only B**. Ask “What event starts the timer, and how long
 
 **Next step.** Replace “after upload” with “after its case closes.” Repeat the check on the revised ticket. If code was written from the old ticket, check ticket → code too. That is the recursive part.
 
-## Run both operators together
+## Run a comparison from scratch
 
-Triple Hecate builds or revises an artifact. Trismegistus checks whether a reader can recover the original obligations from the result. The same piece of work can need both.
+1. **Supply the source and the result.** Label them A and B. Specify what matters, such as dates, exceptions or observable behavior. No existing ledger is required.
+2. **Reconstruct B in isolation.** Give a fresh reader only B. Ask them to state its rules and quote the evidence for each. Record their answer before revealing A. If the reader already saw A, report a self-check.
+3. **Compare in both directions.** Which requirements disappeared or changed? What did B add without support? Give a concrete example of each consequential difference.
+4. **Recheck the affected part.** With permission, correct B and repeat the comparison. Keep earlier findings so a later change cannot silently reintroduce the same error.
 
-1. **Build.** Ask Triple Hecate to expand a brief into a specification. Freeze the brief, specification and ledger separately.
-2. **Check.** Ask Trismegistus to compare them. A fresh reader receives the specification alone. The coordinator compares the frozen reconstruction with the brief and identifies missing, changed and added claims.
-3. **Repair if authorized.** Send disputed keys, counterexamples and affected passages back to Triple Hecate. Preserve the original and unaffected evidence. Recheck the resulting change with Trismegistus.
+For a chain such as policy → ticket → code, check each adjacent pair and compare the final behavior against the original policy. This catches changes that accumulate across several small edits.
 
-The Trismegistus skill includes a pinned Triple Hecate specification and its software categories. One install supports this workflow. The standalone Triple Hecate plugin provides its own invocation. Both use one registry. Installing both does not run both automatically.
+**Only have A?** Ask for a candidate explicitly, for example “Draft a ticket from this policy, then run Trismegistus on the pair.” Preserve the draft separately. The person who drafted it has seen A and cannot supply a blind reconstruction.
 
-Triple Hecate defaults to **EXPAND Tiers 1 + 2**. CONTRACT and Tier 3 each require an explicit request. Building a custom Tier 3 takes an explicit EXPAND then CONTRACT pass over the corpus using Tiers 1 and 2. Apply the resulting matrix only when requested.
+### Evidence and handoff
 
-### Shared handoff
+On a first run create a ledger with a source receipt, candidate receipt and named snapshot. Record the expected claims and reconstructed claims separately. Store each finding with its exact references, evidence, reader exposure, verdict and next check. For a small comparison one appendix can hold all of these. No external registry or service is required.
 
-Use a single coordinator ledger. Each handoff names the parent snapshot, source and candidate revision pairs, profile revision if used, predicate revisions, evidence references, open findings, permitted actions and remaining budget. Import existing keys unchanged. Keep the blind packet separate as described in §3.
+Use a single coordinator ledger. Each handoff names the parent snapshot, source and candidate revision pairs, predicate revisions, evidence references, open findings, permitted actions and remaining budget. Import existing keys unchanged. Keep the blind packet separate as described in §3.
 
-Return each discrepancy with its own key, affected source and candidate references, reconstructed claim, evidence, consequence, disposition and next check. Map a correction to a new candidate revision. A clean comparison establishes correspondence only for the tested scope. Triple Hecate's separate preservation and cost gates still apply to a contraction.
+Return each discrepancy with its own key, affected source and candidate references, reconstructed claim, evidence, consequence, disposition and next check. Map a correction to a new candidate revision. A clean comparison establishes correspondence only for the tested scope.
 
 ## 1. Contract
 
@@ -62,7 +63,7 @@ Hashkeys serve two operational purposes.
 
 ### Compatible identity scheme
 
-Use Triple Hecate's ECTA v1 scheme for new identities. Preserve imported keys and record explicit crosswalks.
+The complete identity scheme is defined here. The literal prefix `ecta:v1` preserves existing addresses. Preserve imported keys and record explicit crosswalks.
 
 ```text
 identity = SHA256(UTF8("ecta:v1|" + namespace + "|" + kind + "|" + slug))
@@ -71,9 +72,21 @@ revision = SHA256(canonical JSON payload bytes)
 receipt  = SHA256(exact captured bytes)
 ```
 
-Use lowercase ASCII identifiers for namespace and kind and stable slash-separated lowercase semantic tokens for slug. Exclude position, current verdict and wording. Store the full identity digest and minting tuple. On a prefix collision retain the existing address, use the full digest for the newcomer and record the collision. For hecate-json-v1 use compact UTF-8 JSON, recursively sorted object keys, unescaped Unicode without normalization, ordered arrays and no floats or nonfinite numbers. Keep the revision digest outside the payload.
+Use lowercase ASCII identifiers for namespace and kind and stable slash-separated lowercase semantic tokens for slug. Exclude position, current verdict and wording. Store the full identity digest and minting tuple. On a prefix collision retain the existing address, use the full digest for the newcomer and record the collision. For `trismegistus-json-v1` use compact UTF-8 JSON, recursively sorted object keys, unescaped Unicode without normalization, ordered arrays and no floats or nonfinite numbers. Keep the revision digest outside the payload.
 
 A snapshot selects one revision per effective key. Every relationship pins both endpoints as `key@revision`. Retain previous revisions, aliases, tombstones, source spans, runner exposure, capture limits, reasons and forward and reverse links. Separate candidate and effective views. Hashes check captured bytes against a trusted digest. They cannot establish authorship, execution or meaning. If hashing is unavailable, mark temporary IDs `UNHASHED` and limit results to provisional findings.
+
+### Computing hashes
+
+The optional helper `scripts/trismegistus_hash.py` uses Python 3.8+ and its standard library. From the skill directory run
+
+```bash
+python3 scripts/trismegistus_hash.py key demo obligation export/expired
+python3 scripts/trismegistus_hash.py receipt source.txt
+python3 scripts/trismegistus_hash.py revision claim.json
+```
+
+The first command returns `demo:a3496f998d659bf8fd3e`. Supply your own files for the other two or use `-` for standard input. For example, a claim payload can be `{"rule":"Reject expired links even for owners."}`. Do not normalize captured bytes. Reject duplicate JSON keys and ambiguous numeric representations in revision inputs. Existing valid v0.2 payloads retain their digest. Preserve the original serialization label on historical records. Verify imported bytes before reusing any decision.
 
 ## 3. Traverse the boundary
 

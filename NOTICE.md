@@ -1,5 +1,5 @@
-# Bundled sources
+# Compatibility with v0.2
 
-The [Triple Hecate v0.3.0 sources](https://github.com/andyfunke/triple-hecate/tree/1927ea702c984d2e6fcb717adc0efbd0645ad49d) by andyfunke are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The skill bundles the unchanged governing specification and hashing script, plus an excerpt of §3 of the legacy three-tier doctrine with an updated introductory note. The invocation instructions adapt the activation rules.
+Version 0.3 is self-contained. The earlier bundle included material from [Triple Hecate by andyfunke](https://github.com/andyfunke/triple-hecate/tree/1927ea702c984d2e6fcb717adc0efbd0645ad49d) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This version removes that bundle and its combined invocation rules. It retains compatible identity and canonicalization conventions for existing evidence.
 
-When updating the bundle, refresh the pinned source, compare both specification copies with their originals and recheck software category identities and the hashing script.
+Use `skills/trismegistus/scripts/trismegistus_hash.py` for new work. The revision output uses the serialization label `trismegistus-json-v1`. Existing keys and digests need no migration. Keep original receipt bytes and metadata intact.
