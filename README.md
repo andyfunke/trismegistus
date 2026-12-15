@@ -1,33 +1,64 @@
 # Trismegistus
 
-**Bidirectional Recursive Correspondence Algorithm (BRCA)**
-
 > That which is derived from above must be independently recoverable from below.
 
-A specification says that expired export links must be rejected even for their owners. Every test passes. Can someone reading only the implementation and its tests recover the phrase **even for their owners**?
+**Did the thing you built still mean what you asked for?** Give Trismegistus the original and the result. It tells you what survived, what disappeared and what was added.
 
-Trismegistus asks that question at every boundary where an idea changes form.
+[Quick manual](MAN.md) · [Specification](trismegistus.md) · [Skill](skills/trismegistus/SKILL.md)
 
-1. **Descent** derives the obligations that the next level must satisfy.
-2. **Ascent** reconstructs what the lower level actually supports, with the intended answer withheld.
-3. **Correspondence** compares the two accounts and sends each discrepancy back to the smallest scope that can resolve it.
+## Try it in a minute
 
-## Start with the hashkeys
+You asked someone to turn a retention policy into an engineering ticket.
 
-Before either traversal, capture the inputs and open the keyed table of contents. Reuse the previous snapshot when continuing. The same searchable key must identify a node in the index, its record and every reference to it in the evidence ledger. Pin the revision as well. This lets a reviewer trace a missing exception back to its source, then find every downstream conclusion affected by a repair.
+| Input | Text |
+|---|---|
+| A · Policy | Delete each file 30 days after its case closes. |
+| B · Ticket | Delete each file 30 days after upload. |
 
-Keep that index outside the blind ascent packet. A reverse pass that reads the original requirement can simply repeat it. [The specification](trismegistus.md) explains how to preserve provenance while withholding the answer.
+Give a fresh reader **only B**. Ask “What event starts the timer, and how long does it run?” Record the answer before showing A. A reviewer who has already read both can still demonstrate the comparison, but must label it a self-check.
 
-## Use it on a change
+| Check | Required by A | Recovered from B | Verdict |
+|---|---|---|---|
+| Action | Delete each file | Delete each file | Matches |
+| Delay | 30 days | 30 days | Matches |
+| Trigger | Case closes | File uploaded | Contradiction |
 
-Give the operator [trismegistus.md](trismegistus.md), the governing requirements, the proposed change, relevant evidence and any prior ledger. For example,
+**Why it matters.** Upload a file on day 0 and close the case on day 60. The ticket deletes it on day 30. The policy says day 90. The ticket can be perfectly clear and still be wrong.
 
-> Check the export policy against the implementation and tests. Descend from the policy. In a fresh context reconstruct behavior from code and test results alone. Compare owner and non-owner behavior separately. Allow two repair rounds. Return the correspondence table, pinned evidence, unresolved cases and next action. Propose changes only.
+**Next step.** Replace “after upload” with “after its case closes.” Repeat the check on the revised ticket. If code was written from the old ticket, check ticket → code too. That is the recursive part.
 
-For a shorter editorial example, compare an original decision with a condensed handoff. Ask a fresh reader to reconstruct the decision, exceptions and unresolved questions from the handoff alone. A missing exception tells you exactly where compression lost information.
+## Which one do I use?
 
-## Relationship to Triple Hecate
+| Your situation | Ask for |
+|---|---|
+| I have a rough idea. What am I missing? | Triple Hecate EXPAND |
+| My spec is bloated. What can I safely remove? | Triple Hecate CONTRACT with a preservation rule and cost |
+| I have a spec and code. Where do they disagree? | Trismegistus |
+| Turn these notes into a spec and check that nothing important changed. | Triple Hecate, then Trismegistus |
 
-[Triple Hecate](https://github.com/andyfunke/triple-hecate) expands or reduces the work **within a node**. Trismegistus checks what survives **between levels**. Either can run alone. When combined, share the registry and receipts. A reduction can be cheaper and still fail correspondence.
+## Run both operators together
 
-This repository maintains the operator as a portable specification. It includes a [worked ledger and acceptance checks](trismegistus.md#worked-lookup-across-two-passes).
+Triple Hecate builds or revises an artifact. Trismegistus checks whether a reader can recover the original obligations from the result. The same piece of work can need both.
+
+1. **Build.** Ask Triple Hecate to expand a brief into a specification. Freeze the brief, specification and ledger separately.
+2. **Check.** Ask Trismegistus to compare them. A fresh reader receives the specification alone. The coordinator compares the frozen reconstruction with the brief and identifies missing, changed and added claims.
+3. **Repair if authorized.** Send disputed keys, counterexamples and affected passages back to Triple Hecate. Preserve the original and unaffected evidence. Recheck the resulting change with Trismegistus.
+
+The Trismegistus skill includes a pinned Triple Hecate specification and its software categories. One install supports this workflow. The standalone Triple Hecate plugin provides its own invocation. Both use one registry. Installing both does not run both automatically.
+
+Triple Hecate defaults to **EXPAND Tiers 1 + 2**. CONTRACT and Tier 3 each require an explicit request. Building a custom Tier 3 takes an explicit EXPAND then CONTRACT pass over the corpus using Tiers 1 and 2. Apply the resulting matrix only when requested.
+
+## Install or use directly
+
+For Claude Code, install this repository as a plugin.
+
+```bash
+claude plugin marketplace add andyfunke/trismegistus
+claude plugin install trismegistus@trismegistus
+```
+
+For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md) and the two artifacts. For a combined chat run also attach [triple_hecate.md](skills/trismegistus/references/triple_hecate.md).
+
+> Trismegistus. Compare the attached ticket with the policy. Reconstruct the ticket in isolation if possible. Flag changed triggers, deadlines and exceptions. Give me the smallest correction and a case that would catch the error.
+
+The skill supplies instructions. It cannot guarantee a fresh context or an independent reviewer. The [specification](trismegistus.md) defines how to report those limits and preserve evidence. [Bundled sources and attribution](NOTICE.md).

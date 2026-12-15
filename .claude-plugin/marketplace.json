@@ -1,0 +1,13 @@
+{
+  "name": "trismegistus",
+  "owner": {
+    "name": "andyfunke"
+  },
+  "plugins": [
+    {
+      "name": "trismegistus",
+      "source": "./",
+      "description": "Compare a source with its derivative by reconstructing the result independently. Includes Triple Hecate for combined workflows."
+    }
+  ]
+}

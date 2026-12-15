@@ -1,6 +1,49 @@
 # Trismegistus
 
-Bidirectional Recursive Correspondence Algorithm (BRCA) · v0.1.0 · proposed specification
+Bidirectional Recursive Correspondence Algorithm (BRCA) · v0.2.0 · proposed specification
+
+> That which is derived from above must be independently recoverable from below.
+
+Start with **A**, the governing material, and **B**, the artifact produced from it. Derive what A requires (descent), reconstruct what B actually says or does (ascent), then compare the two accounts (correspondence). Return the differences first. Preserve the evidence separately. If only one artifact exists, identify the missing side. Never invent a second artifact and present it as independent evidence.
+
+## Try it in a minute
+
+You asked someone to turn a retention policy into an engineering ticket.
+
+| Input | Text |
+|---|---|
+| A · Policy | Delete each file 30 days after its case closes. |
+| B · Ticket | Delete each file 30 days after upload. |
+
+Give a fresh reader **only B**. Ask “What event starts the timer, and how long does it run?” Record the answer before showing A. A reviewer who has already read both can still demonstrate the comparison, but must label it a self-check.
+
+| Check | Required by A | Recovered from B | Verdict |
+|---|---|---|---|
+| Action | Delete each file | Delete each file | Matches |
+| Delay | 30 days | 30 days | Matches |
+| Trigger | Case closes | File uploaded | Contradiction |
+
+**Why it matters.** Upload a file on day 0 and close the case on day 60. The ticket deletes it on day 30. The policy says day 90. The ticket can be perfectly clear and still be wrong.
+
+**Next step.** Replace “after upload” with “after its case closes.” Repeat the check on the revised ticket. If code was written from the old ticket, check ticket → code too. That is the recursive part.
+
+## Run both operators together
+
+Triple Hecate builds or revises an artifact. Trismegistus checks whether a reader can recover the original obligations from the result. The same piece of work can need both.
+
+1. **Build.** Ask Triple Hecate to expand a brief into a specification. Freeze the brief, specification and ledger separately.
+2. **Check.** Ask Trismegistus to compare them. A fresh reader receives the specification alone. The coordinator compares the frozen reconstruction with the brief and identifies missing, changed and added claims.
+3. **Repair if authorized.** Send disputed keys, counterexamples and affected passages back to Triple Hecate. Preserve the original and unaffected evidence. Recheck the resulting change with Trismegistus.
+
+The Trismegistus skill includes a pinned Triple Hecate specification and its software categories. One install supports this workflow. The standalone Triple Hecate plugin provides its own invocation. Both use one registry. Installing both does not run both automatically.
+
+Triple Hecate defaults to **EXPAND Tiers 1 + 2**. CONTRACT and Tier 3 each require an explicit request. Building a custom Tier 3 takes an explicit EXPAND then CONTRACT pass over the corpus using Tiers 1 and 2. Apply the resulting matrix only when requested.
+
+### Shared handoff
+
+Use a single coordinator ledger. Each handoff names the parent snapshot, source and candidate revision pairs, profile revision if used, predicate revisions, evidence references, open findings, permitted actions and remaining budget. Import existing keys unchanged. Keep the blind packet separate as described in §3.
+
+Return each discrepancy with its own key, affected source and candidate references, reconstructed claim, evidence, consequence, disposition and next check. Map a correction to a new candidate revision. A clean comparison establishes correspondence only for the tested scope. Triple Hecate's separate preservation and cost gates still apply to a contraction.
 
 ## 1. Contract
 
