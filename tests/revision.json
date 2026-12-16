@@ -1,0 +1,1698 @@
+{
+  "base": "2ac357558c4a248343bab88ae66d6db6965d7fd1",
+  "tests": "03f5e49cfddf5c0f2b363ccd86b89ac3a6971716",
+  "reviewed": "7bc370545f4587f2a929da795003bc3c17af11dd",
+  "shared_gate_section_sha256": "dd1bee7413e8f7efbfd6c72fdcf69d69bcc09d51087d1b0e52e1980ebd3f186b",
+  "cases_sha256": "f5ac6d046b8119f8861d2228049a4dc6ee2e48dc15d6a0cb0c3be6eb220a36e9",
+  "cases_revision": "03f5e49cfddf5c0f2b363ccd86b89ac3a6971716",
+  "blocks": [
+    {
+      "key": "br:89b3eee41f73dc7ee1b2",
+      "mint_slug": "operators/claude-plugin-marketplace-json/edit-1",
+      "path": ".claude-plugin/marketplace.json",
+      "prior_hunk": [
+        10,
+        10
+      ],
+      "prior_bytes": "8155a403ea993a5cf9664bead9696d120c56fb876ab457fe9aa8d81bc288a92e",
+      "span": [
+        10,
+        10
+      ],
+      "current_bytes": "9b8e71a6165f5e53a342e7ce528286cfa5d568ca70da2a24862271d294023283",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:e13d363664c3596993bb",
+      "mint_slug": "operators/claude-plugin-plugin-json/edit-2",
+      "path": ".claude-plugin/plugin.json",
+      "prior_hunk": [
+        3,
+        4
+      ],
+      "prior_bytes": "3dbe85569130e6074916d43b80cf9f267983ee007cce5057ff3dbfcca514d7c3",
+      "span": [
+        3,
+        4
+      ],
+      "current_bytes": "d52e2e8379d6248d5b5ae9f1d9008abbe8ba150e1b4c4436b79e7e28c0a02c04",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:8428b0b581164eba383d",
+      "mint_slug": "operators/man-md/edit-3",
+      "path": "MAN.md",
+      "prior_hunk": [
+        3,
+        3
+      ],
+      "prior_bytes": "4855c7b07676ee10c6601e91426d599351b1a53a9d6b60b19fc3d07dc9b35bb9",
+      "span": [
+        3,
+        3
+      ],
+      "current_bytes": "e4d140f1c8d114c8f4ddd24538c680f57bf6e65131f6b9269192a2724db5552b",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:a166a705c6ce290d00cc",
+      "mint_slug": "operators/man-md/edit-4",
+      "path": "MAN.md",
+      "prior_hunk": [
+        11,
+        11
+      ],
+      "prior_bytes": "bb74d62d1fb1a9fee1af6ace36100e58a6cf7c723f22f9aef181d8271ff33401",
+      "span": [
+        11,
+        11
+      ],
+      "current_bytes": "d35a732b2fc2615c2f11c34d5d43f18bd0f88aa31e2596bc0e74589a04e2cc32",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:1dc15bd9d7f0295ae4b6",
+      "mint_slug": "operators/man-md/edit-5",
+      "path": "MAN.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        22,
+        23
+      ],
+      "current_bytes": "4d4cd047addf76deb4c5573171ec23e443c291d9a720bb98faa021432f688a54",
+      "operation": "insert",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:e57833ff52ddc27cd55e",
+      "mint_slug": "operators/notice-md/edit-6",
+      "path": "NOTICE.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        8,
+        9
+      ],
+      "current_bytes": "98146cd69be043aba74f22efa3bde2686bf6b2d39eddc40f373519c6d2b484aa",
+      "operation": "insert",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:2211cff8749a23c196b6",
+      "mint_slug": "operators/readme-md/edit-7",
+      "path": "README.md",
+      "prior_hunk": [
+        5,
+        5
+      ],
+      "prior_bytes": "66c89fcc8145736efc32ecf17eab661b4d0a3c399f11721051d901404bdeef79",
+      "span": [
+        5,
+        5
+      ],
+      "current_bytes": "e4d140f1c8d114c8f4ddd24538c680f57bf6e65131f6b9269192a2724db5552b",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:d2e96cc07ad475131896",
+      "mint_slug": "operators/readme-md/edit-8",
+      "path": "README.md",
+      "prior_hunk": [
+        7,
+        7
+      ],
+      "prior_bytes": "a0f63324103b1d474c6881e0827135dc9a03eb6bcf1dec43ed522e16d09446c7",
+      "span": [
+        7,
+        7
+      ],
+      "current_bytes": "08cdf968645fb13fab3436a529733ad600de288cb9c577a70b17b1e27cc00de4",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:4c776bf0aee700f12a72",
+      "mint_slug": "operators/readme-md/edit-9",
+      "path": "README.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        46,
+        49
+      ],
+      "current_bytes": "f83cefe3b867095d49b75858f2a427bd9f50abfab405afa485a6a68e4dee7276",
+      "operation": "insert",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:0845076865bad87f5bcf",
+      "mint_slug": "operators/examples-testgen-py/edit-10",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        1,
+        6
+      ],
+      "current_bytes": "5c58cabbbbbba52d71da1140d2fa2573a4f0334646be6f938f0cc0af0b6af596",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:e4758b6c645e712de72f",
+      "mint_slug": "operators/examples-testgen-py/edit-11",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        7,
+        19
+      ],
+      "current_bytes": "5b8863952cddeaf37356d9155d6fe469ba0c3217c45c01eff4a635e8ec67b793",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:7e3999b20bb36b76f6ac",
+      "mint_slug": "operators/examples-testgen-py/edit-12",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        20,
+        22
+      ],
+      "current_bytes": "9b560dfb9b020f0b2acfed82e2271c0d5301894f1f7c01cfebe04adbd641d3c5",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:963ddc62276fd490a857",
+      "mint_slug": "operators/examples-testgen-py/edit-13",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        23,
+        26
+      ],
+      "current_bytes": "1e929b0cb2d74cc3f232449edbe19392c51762c694196a6483c18705b480ca33",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:df87cef616f54b945a2e",
+      "mint_slug": "operators/examples-testgen-py/edit-14",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        27,
+        37
+      ],
+      "current_bytes": "01a8fab0e73082617f5cdd41eddedd94787f4d4ff4aaffdb0cfde2570d86cc62",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:ed5c880bac8b3699b0ae",
+      "mint_slug": "operators/examples-testgen-py/edit-15",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        38,
+        41
+      ],
+      "current_bytes": "03370608aeaf2b03ee68912dea21e71b01da9b9a5ef5deab456936a0f83eb7d2",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:f4a9b5084edca101a1ab",
+      "mint_slug": "operators/examples-testgen-py/edit-16",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        42,
+        58
+      ],
+      "current_bytes": "d3dfc62f980790c8b190b3b4bd69c18f108c5926b9b6e83995fa709fa4842591",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:db31872e6e4ecd36f1e0",
+      "mint_slug": "operators/examples-testgen-py/edit-17",
+      "path": "examples/testgen.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        59,
+        76
+      ],
+      "current_bytes": "c3aa48e999f5ef9dcefa2bd049e8c984d6c89c60af7f671a1d1e1e6e52c57e3d",
+      "operation": "insert",
+      "reason": "challenge delivery and coverage at the consuming callback"
+    },
+    {
+      "key": "br:60d7e499f8eba12a79d7",
+      "mint_slug": "operators/skills-trismegistus-skill-md/edit-18",
+      "path": "skills/trismegistus/SKILL.md",
+      "prior_hunk": [
+        3,
+        3
+      ],
+      "prior_bytes": "1efb4d3fe894dac3c8a852d26c8bcc1a89cf5c2e4dde5affc5110b50f48ddc40",
+      "span": [
+        3,
+        3
+      ],
+      "current_bytes": "56f398eee63d48b1bd9d78aababcf0d9d2df0e2b8ea353c823d4f8680edc86d3",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:d253e5d2276f7ca0714a",
+      "mint_slug": "operators/skills-trismegistus-skill-md/edit-19",
+      "path": "skills/trismegistus/SKILL.md",
+      "prior_hunk": [
+        6,
+        6
+      ],
+      "prior_bytes": "04314e1cdcc7de6c7efbacbf56ee7f5bd511fa52b21bd21159b63e7f93b5185e",
+      "span": [
+        6,
+        6
+      ],
+      "current_bytes": "702f8ce299c14c2fe467d40f50382268da6ae667e1039cbd3eaa529c6ffc3e08",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:348aea2c9ebfa1668462",
+      "mint_slug": "operators/skills-trismegistus-skill-md/edit-20",
+      "path": "skills/trismegistus/SKILL.md",
+      "prior_hunk": [
+        12,
+        13
+      ],
+      "prior_bytes": "f45d6f12015c83898ba300009be69c2f9b5089b2a5517f9c2cde272997e80794",
+      "span": [
+        12,
+        13
+      ],
+      "current_bytes": "7973a3a45a1f1a493f78a8c0c497c8ad733a4c3128da71767e87881b9674f674",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:becb83e9b0b39ab4b746",
+      "mint_slug": "operators/skills-trismegistus-skill-md/edit-21",
+      "path": "skills/trismegistus/SKILL.md",
+      "prior_hunk": [
+        16,
+        16
+      ],
+      "prior_bytes": "51e8866b206938f6953110f6b5a644171055aaf2747fcc1f4b7d077fe8530999",
+      "span": [
+        16,
+        16
+      ],
+      "current_bytes": "0d0f48801637b2c41402516e0fff4e83e59b1ba5d0946ae630b5ece6f48db645",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "br:d9ed6a1c3e13715877b0",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-22",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        5,
+        5
+      ],
+      "prior_bytes": "66c89fcc8145736efc32ecf17eab661b4d0a3c399f11721051d901404bdeef79",
+      "span": [
+        5,
+        5
+      ],
+      "current_bytes": "e4d140f1c8d114c8f4ddd24538c680f57bf6e65131f6b9269192a2724db5552b",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:98aa2471ed6ccaba05df",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-23",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        28,
+        28
+      ],
+      "prior_bytes": "6f75e3ccd0f91ccb066021e1e907f33479198b3d2c5cb4904537ed92e6c174e3",
+      "span": [
+        28,
+        28
+      ],
+      "current_bytes": "16a1ec5f83f96f331f1373bcb9954faff8965b71dda737f30fb8b0a0521b32fc",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:f462f5b5c51b912b0ef8",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-24",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        70,
+        71
+      ],
+      "current_bytes": "2dd2ecf8c2fc26a2e8d05a48a1638456b5ae4aeceb58a964932619c4b88c2443",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:8eb41017222e46ff6642",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-25",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        72,
+        73
+      ],
+      "current_bytes": "00d73edd4c4a11d7fc9143250e6cda89556bb8b3936f7a89cdf2a437ed29c0e3",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:84a235fe89abcbaee0c2",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-26",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        74,
+        75
+      ],
+      "current_bytes": "cb3bf5154ddb0a05bdbd5f59e1c75dea9c55b2d7961b3340570cbfa7001331b9",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:2a09563d1b1bcf06fdf5",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-27",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        76,
+        82
+      ],
+      "current_bytes": "9da0daab8e6ae0d8b761550b59a8287dad15812d7bcb74e3ebc5b1fc6f8e1172",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:2ac6be4c1bfa5f334d9e",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-28",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        83,
+        84
+      ],
+      "current_bytes": "a7d86fa983607c36578e3302057edf5008c85326bdf8a767ab11b8ccef5b356b",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:c9a24c58effdfc1c7afb",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-29",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        85,
+        86
+      ],
+      "current_bytes": "652df30590543520898b01f4c65aab52a6fcbec1b29870626151be7ae88fc9a5",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:c9e5ed22081420718dce",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-30",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        87,
+        88
+      ],
+      "current_bytes": "09ca8792ce6ed720bc439c29dff509e8735113c6530e2d11b4490c3d1aa4d9c6",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:65dd950c46b77260435d",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-31",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        89,
+        90
+      ],
+      "current_bytes": "3a9862cef63035442ec4cff2942b39f09513cf2e6ee153f4dbb2ad618ab31890",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:ce1c6fb33da0afa9d82e",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-32",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        91,
+        92
+      ],
+      "current_bytes": "f85cb403dbc8156e12e89d3ede39c079d8b93e78ed7b2bcc7e3b7f5fde72f5cf",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:28f89fbf5124b2ad56da",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-33",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        93,
+        94
+      ],
+      "current_bytes": "6f3fa63d669aa6926f111f1f1ff484bec75031d0a6cfe17bf00fe6c05bccd3bf",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:6951abb4b7922d2e4d0f",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-34",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        95,
+        96
+      ],
+      "current_bytes": "86ccc276d84ae29017783527fc6d9556bef93b312762ecf3af1e9c509acd871f",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:f587fa9fd48cc5317412",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-35",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        97,
+        97
+      ],
+      "current_bytes": "b0ddb8fb524bbe795299852ffde16a0a01684c4d36de067ad666b397dcb79f26",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:b9015248dada3c909342",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-36",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        98,
+        98
+      ],
+      "current_bytes": "9c5fdbd6ea6a74bb650398e9ffd9901c8467de509e49f7e2cfef39e00cbea60d",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:42f59963dca1d477811a",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-37",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        99,
+        99
+      ],
+      "current_bytes": "126e2c20e8208a86c00b95c6e00045adef03c06357dcd12ea8fed17b21cdbefb",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:455f7218ede3751d8d85",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-38",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        100,
+        100
+      ],
+      "current_bytes": "9482e6c34f88583f2d06d83841899fb7aba592788a82a21c57a1ceb68248b3a4",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:98abe9b5b422d58c2416",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-39",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        101,
+        101
+      ],
+      "current_bytes": "a4c830414d4f8e13f4c89f5d7e4a9b4d661e0de94c34cd3c1cd878ea6d484839",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:142f2e983cb83f3b9852",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-40",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        102,
+        103
+      ],
+      "current_bytes": "70508b706211b1b59937a7eca5d1cf0c9a163a960dc4d9053c00687df25b51ea",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:355524a3106251b8d68c",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-41",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        104,
+        105
+      ],
+      "current_bytes": "cc8b79bfa2e8b7b2f19edc933689ed39f60d610923f1ef9f7b65a06bb2824fd5",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:8a1b8850ab3f8c3d8fdf",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-42",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        106,
+        107
+      ],
+      "current_bytes": "3a121617d83ebec5e7663017026495a9deebeffd4b0c396b445ce90ad1209794",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:4c0db0b87502fe7dcd35",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-43",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        108,
+        109
+      ],
+      "current_bytes": "235a3a12ffc01fe7cf0b47a7972b7650f283f5a8daa68d39956e85d03b6587e1",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:6a5330d7f09bf5b5c54d",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-44",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        110,
+        110
+      ],
+      "current_bytes": "8573471874cf4a686850c0273f71d02086d5df44aec2549eab55522650ec1441",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:672c8d7f9747f6ef1a58",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-45",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        74,
+        74
+      ],
+      "prior_bytes": "faa5be7c87e43d6d12c87e2d450920847f5428b69af22efdbf0fbd383ac1697f",
+      "span": [
+        114,
+        114
+      ],
+      "current_bytes": "531a9c09c360f720ff7ea60ce7b325a6b0dae688d08eb8ad161df98a6a13d907",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:3c7c154201f46c372a66",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-46",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        85,
+        85
+      ],
+      "prior_bytes": "7bc2d61680ded1e3ee04be4a313f03b6dfab5931e0ab8f2ab3a00f5269bf0430",
+      "span": [
+        125,
+        125
+      ],
+      "current_bytes": "421fbbb5e7b73e9207dc33562adeb7d38e0d965fb6a9beb3be0bc437886b5796",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:b639ffca3a653aa31b9a",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-47",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        88,
+        88
+      ],
+      "prior_bytes": "113d7abc99e0b3a70d9566e710d6f321129cb22ec5511a12ec24688afffb61ba",
+      "span": [
+        128,
+        128
+      ],
+      "current_bytes": "a04088b6663257988ee4ae609094e582796d7efce619a63a4b321c068434e052",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:fd67dda8b7a242398201",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-48",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        103,
+        103
+      ],
+      "prior_bytes": "8ae60988b54e3900ffc355b4a8d2417c11f2c52c5975b5000798bbf33d32bf1f",
+      "span": [
+        143,
+        149
+      ],
+      "current_bytes": "ecfe03368739cb0924cf94dd5e097bd74b81455fb6300911652bceb62eeec489",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:618188ee2259b7589ede",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-49",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        108,
+        109
+      ],
+      "prior_bytes": "227734901c8b71cb85047e8f51b7bc7d8470d672d5713e8142e66ce414594a94",
+      "span": [
+        154,
+        155
+      ],
+      "current_bytes": "c29bd08aa918234f800abacb7919548713f3bba2abd8f24efc45a8df19e686f5",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:c29152a01b57350ecd2e",
+      "mint_slug": "operators/skills-trismegistus-references-trismegistus-md/edit-50",
+      "path": "skills/trismegistus/references/trismegistus.md",
+      "prior_hunk": [
+        164,
+        164
+      ],
+      "prior_bytes": "a7083d9a92ad756a3f8c455becb91a8bd175a6b37eb00a742c8afee6b26c592c",
+      "span": [
+        210,
+        210
+      ],
+      "current_bytes": "ae0aa1e64a76513f1211aa7705adfd34202d4bf2781a3f458bf6b558cee7cd9c",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:906cf0790ca169ddce09",
+      "mint_slug": "operators/tests-cases-md/edit-51",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        1,
+        2
+      ],
+      "current_bytes": "ed7723640009bcfbae8795eac3f2d6814d888a910032da7081776d547b4ee752",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:a58d26803363047623fd",
+      "mint_slug": "operators/tests-cases-md/edit-52",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        3,
+        4
+      ],
+      "current_bytes": "52ba97a1242b75b2ec65bad5227885fedd2ab237499f523f140ed1a4c1d090fb",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:af141882e191e7909358",
+      "mint_slug": "operators/tests-cases-md/edit-53",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        5,
+        6
+      ],
+      "current_bytes": "5dfac54befb7bac604a6e2863d3c64415753fa0fbee56cbd55d7ecee865f7b76",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:1ad52b3c7f4af02033d1",
+      "mint_slug": "operators/tests-cases-md/edit-54",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        7,
+        7
+      ],
+      "current_bytes": "4cc2cc6f5c0fab24c1064aa75f2772a21d50515255a2f03826b48282ee21ee2f",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:4ba3d9dd6ec4669ae856",
+      "mint_slug": "operators/tests-cases-md/edit-55",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        8,
+        8
+      ],
+      "current_bytes": "d8f683ca7bf024ef60954e7ff0a0d9d090ef56c31009d84841d44482caae66ba",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:14815e24d6563b079192",
+      "mint_slug": "operators/tests-cases-md/edit-56",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        9,
+        9
+      ],
+      "current_bytes": "c00c66fa3fe9576d9da8c23a9c3d3e56f65d43f7427b33f169057294683f8115",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:a27762970b39bf59f847",
+      "mint_slug": "operators/tests-cases-md/edit-57",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        10,
+        10
+      ],
+      "current_bytes": "7922fe910e42a1e12261f36a4eaecf1bd5e6eb914dd751358d3380c5f10ae2f3",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:b71ca4308865c920ebd3",
+      "mint_slug": "operators/tests-cases-md/edit-58",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        11,
+        11
+      ],
+      "current_bytes": "86bbcc3e9a753e369515e7faa478cfeeb7369c0dcbaa004ae2038a445aacfdfb",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:8c928fd5861bac8ea884",
+      "mint_slug": "operators/tests-cases-md/edit-59",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        12,
+        12
+      ],
+      "current_bytes": "af7fb5103c58b7ca625444356910a06b3927009eda1223023fc801b0e29f068a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:da07c26d8640496741d5",
+      "mint_slug": "operators/tests-cases-md/edit-60",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        13,
+        13
+      ],
+      "current_bytes": "3b8f28f30dbad58360fdb92c9c839f23d156a9d45f4b26fc28ecd015d6b0e62f",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:96c71d15e037a0848051",
+      "mint_slug": "operators/tests-cases-md/edit-61",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        14,
+        14
+      ],
+      "current_bytes": "71b92f04a051b7ebbc3ba20221fc05b3bcb890f0353b09006de01207e132f6c5",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:a9ea5a043e11ac1c0d8c",
+      "mint_slug": "operators/tests-cases-md/edit-62",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        15,
+        15
+      ],
+      "current_bytes": "cf6f896e795a7b6ba5ce52ae7faf3c8400b14bf5a9c2c28efab572dd5c0abe6a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:77d714dcfa567595336d",
+      "mint_slug": "operators/tests-cases-md/edit-63",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        16,
+        16
+      ],
+      "current_bytes": "c5e98479aa999145897e6795e7fb0db07fd94f788093281d7634b320b4580136",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:c119ceb94f7d0eb5338c",
+      "mint_slug": "operators/tests-cases-md/edit-64",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        17,
+        17
+      ],
+      "current_bytes": "4895c36ec6265efac36609d3e95ed779161c96cee4b0253e0761172e89e7205a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:87cb996d4d87d00cc9e5",
+      "mint_slug": "operators/tests-cases-md/edit-65",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        18,
+        18
+      ],
+      "current_bytes": "5481daf800debb753e63266b932f351b982e62d93302b1128f5440067784a662",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:6b1414ad10bf2e4ba648",
+      "mint_slug": "operators/tests-cases-md/edit-66",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        19,
+        19
+      ],
+      "current_bytes": "7319ca1a83afd4b4882d0bd3ddb3db766857d0c2ddd3cf7aa8519d90c3ab7c74",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:92eab66e5f90712ad9db",
+      "mint_slug": "operators/tests-cases-md/edit-67",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        20,
+        20
+      ],
+      "current_bytes": "29df54198b783d9c430f5d45c8763a479f9540f66f718decbab71d6c8a0b912a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:b493311f1a0c41689d53",
+      "mint_slug": "operators/tests-cases-md/edit-68",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        21,
+        21
+      ],
+      "current_bytes": "0bc45c1ff6f57bbf1cde71ef6e5487980d5ac3c77779db0db2d9e61565cec3b3",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:f3e3c5b87e88ca7db049",
+      "mint_slug": "operators/tests-cases-md/edit-69",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        22,
+        22
+      ],
+      "current_bytes": "843bdedff8668d40c3fcafbe3db168c27104e56f5de98a1da018b7bff1004883",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:0fc4822ec1503b0dc67c",
+      "mint_slug": "operators/tests-cases-md/edit-70",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        23,
+        23
+      ],
+      "current_bytes": "a343168402956d74b97ca0798bf793c1de517ce8a357084095ba57b81e456a9c",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:ad0ec8fcf0b26cf89fb1",
+      "mint_slug": "operators/tests-cases-md/edit-71",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        24,
+        24
+      ],
+      "current_bytes": "c61924d2b4ea9dda56abad0e954acd5acde0e8bf1edb3c2101b8a3107e7188b3",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:2fa726bab9426b18a924",
+      "mint_slug": "operators/tests-test-distribution-py/edit-72",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        1,
+        5
+      ],
+      "current_bytes": "a5537794f4972c39d860a786ed2c66f4886100622e631604d1acddaa06f1f12c",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:fd59971bcd8d862ff5f2",
+      "mint_slug": "operators/tests-test-distribution-py/edit-73",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        6,
+        12
+      ],
+      "current_bytes": "75be2dce44dde0bc4f1f8f605a088b2245a062556066ff380a427b6f2c394ebf",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:60aae112c11fba1240fd",
+      "mint_slug": "operators/tests-test-distribution-py/edit-74",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        13,
+        16
+      ],
+      "current_bytes": "3b0aac7f41202b0e7001abf11ce3637919dd022a49c83d6b9e5c71df8e43d4d6",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:29c762a5da0a60219861",
+      "mint_slug": "operators/tests-test-distribution-py/edit-75",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        17,
+        24
+      ],
+      "current_bytes": "5b3fc471615fdab2b5181b15e054ef914557ba0c4213eddf9664f89521b60d54",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:6dc53e0dcec7171c8b04",
+      "mint_slug": "operators/tests-test-distribution-py/edit-76",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        25,
+        32
+      ],
+      "current_bytes": "f8db84cd04481533dac123176c4d1fea5d3e89c934eb934c40b2f5ee0e80c820",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:ab00df1a0c2b3b105254",
+      "mint_slug": "operators/tests-test-distribution-py/edit-77",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        33,
+        37
+      ],
+      "current_bytes": "513ec09672e9aef84b5878a307116b7e409cfc706d060358ba42d70e22cae70a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "br:2201831ed8dbc27444e0",
+      "mint_slug": "operators/trismegistus-md/edit-78",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        5,
+        5
+      ],
+      "prior_bytes": "66c89fcc8145736efc32ecf17eab661b4d0a3c399f11721051d901404bdeef79",
+      "span": [
+        5,
+        5
+      ],
+      "current_bytes": "e4d140f1c8d114c8f4ddd24538c680f57bf6e65131f6b9269192a2724db5552b",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:fb6efcf4ad9836a4ab6d",
+      "mint_slug": "operators/trismegistus-md/edit-79",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        28,
+        28
+      ],
+      "prior_bytes": "6f75e3ccd0f91ccb066021e1e907f33479198b3d2c5cb4904537ed92e6c174e3",
+      "span": [
+        28,
+        28
+      ],
+      "current_bytes": "16a1ec5f83f96f331f1373bcb9954faff8965b71dda737f30fb8b0a0521b32fc",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:36a98fdf3fcb35311103",
+      "mint_slug": "operators/trismegistus-md/edit-80",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        70,
+        71
+      ],
+      "current_bytes": "2dd2ecf8c2fc26a2e8d05a48a1638456b5ae4aeceb58a964932619c4b88c2443",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:52ebdbe099f844ec7a2a",
+      "mint_slug": "operators/trismegistus-md/edit-81",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        72,
+        73
+      ],
+      "current_bytes": "00d73edd4c4a11d7fc9143250e6cda89556bb8b3936f7a89cdf2a437ed29c0e3",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:05ac3da847586a0a07a6",
+      "mint_slug": "operators/trismegistus-md/edit-82",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        74,
+        75
+      ],
+      "current_bytes": "cb3bf5154ddb0a05bdbd5f59e1c75dea9c55b2d7961b3340570cbfa7001331b9",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:58e794846f22ffbe3ba5",
+      "mint_slug": "operators/trismegistus-md/edit-83",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        76,
+        82
+      ],
+      "current_bytes": "9da0daab8e6ae0d8b761550b59a8287dad15812d7bcb74e3ebc5b1fc6f8e1172",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:847945dc4640a4eea639",
+      "mint_slug": "operators/trismegistus-md/edit-84",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        83,
+        84
+      ],
+      "current_bytes": "a7d86fa983607c36578e3302057edf5008c85326bdf8a767ab11b8ccef5b356b",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:3c171cd6445003d663bf",
+      "mint_slug": "operators/trismegistus-md/edit-85",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        85,
+        86
+      ],
+      "current_bytes": "652df30590543520898b01f4c65aab52a6fcbec1b29870626151be7ae88fc9a5",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:14d23252b3556fbb0d85",
+      "mint_slug": "operators/trismegistus-md/edit-86",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        87,
+        88
+      ],
+      "current_bytes": "09ca8792ce6ed720bc439c29dff509e8735113c6530e2d11b4490c3d1aa4d9c6",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:9a50d2019a39129daf15",
+      "mint_slug": "operators/trismegistus-md/edit-87",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        89,
+        90
+      ],
+      "current_bytes": "3a9862cef63035442ec4cff2942b39f09513cf2e6ee153f4dbb2ad618ab31890",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:69b6634f0b50f4f02316",
+      "mint_slug": "operators/trismegistus-md/edit-88",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        91,
+        92
+      ],
+      "current_bytes": "f85cb403dbc8156e12e89d3ede39c079d8b93e78ed7b2bcc7e3b7f5fde72f5cf",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:2d43568ca7d5ad7bbd49",
+      "mint_slug": "operators/trismegistus-md/edit-89",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        93,
+        94
+      ],
+      "current_bytes": "6f3fa63d669aa6926f111f1f1ff484bec75031d0a6cfe17bf00fe6c05bccd3bf",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:1a76178d62d3ba5b52f5",
+      "mint_slug": "operators/trismegistus-md/edit-90",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        95,
+        96
+      ],
+      "current_bytes": "86ccc276d84ae29017783527fc6d9556bef93b312762ecf3af1e9c509acd871f",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:ec5a2437de60ba66dc01",
+      "mint_slug": "operators/trismegistus-md/edit-91",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        97,
+        97
+      ],
+      "current_bytes": "b0ddb8fb524bbe795299852ffde16a0a01684c4d36de067ad666b397dcb79f26",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:0bc2f77a79f9135d3f61",
+      "mint_slug": "operators/trismegistus-md/edit-92",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        98,
+        98
+      ],
+      "current_bytes": "9c5fdbd6ea6a74bb650398e9ffd9901c8467de509e49f7e2cfef39e00cbea60d",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:ab88c008ab4a566fa40f",
+      "mint_slug": "operators/trismegistus-md/edit-93",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        99,
+        99
+      ],
+      "current_bytes": "126e2c20e8208a86c00b95c6e00045adef03c06357dcd12ea8fed17b21cdbefb",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:a6524791584ff41237fc",
+      "mint_slug": "operators/trismegistus-md/edit-94",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        100,
+        100
+      ],
+      "current_bytes": "9482e6c34f88583f2d06d83841899fb7aba592788a82a21c57a1ceb68248b3a4",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:70bbed9f71049d45e73d",
+      "mint_slug": "operators/trismegistus-md/edit-95",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        101,
+        101
+      ],
+      "current_bytes": "a4c830414d4f8e13f4c89f5d7e4a9b4d661e0de94c34cd3c1cd878ea6d484839",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:103f173d1411b638e620",
+      "mint_slug": "operators/trismegistus-md/edit-96",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        102,
+        103
+      ],
+      "current_bytes": "70508b706211b1b59937a7eca5d1cf0c9a163a960dc4d9053c00687df25b51ea",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:0fa89347bd60640a3841",
+      "mint_slug": "operators/trismegistus-md/edit-97",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        104,
+        105
+      ],
+      "current_bytes": "cc8b79bfa2e8b7b2f19edc933689ed39f60d610923f1ef9f7b65a06bb2824fd5",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:51a37f33280f8ba3087a",
+      "mint_slug": "operators/trismegistus-md/edit-98",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        106,
+        107
+      ],
+      "current_bytes": "3a121617d83ebec5e7663017026495a9deebeffd4b0c396b445ce90ad1209794",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:42fa892646ecf33775a5",
+      "mint_slug": "operators/trismegistus-md/edit-99",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        108,
+        109
+      ],
+      "current_bytes": "235a3a12ffc01fe7cf0b47a7972b7650f283f5a8daa68d39956e85d03b6587e1",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:516937c31f9fe857102b",
+      "mint_slug": "operators/trismegistus-md/edit-100",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        70,
+        70
+      ],
+      "prior_bytes": "e43bc4ce57b1e3a022005513b0d2697712afaa8fc0fe6951b176ddd5eeaf13a1",
+      "span": [
+        110,
+        110
+      ],
+      "current_bytes": "8573471874cf4a686850c0273f71d02086d5df44aec2549eab55522650ec1441",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:69efce43dcf9d8bc7544",
+      "mint_slug": "operators/trismegistus-md/edit-101",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        74,
+        74
+      ],
+      "prior_bytes": "faa5be7c87e43d6d12c87e2d450920847f5428b69af22efdbf0fbd383ac1697f",
+      "span": [
+        114,
+        114
+      ],
+      "current_bytes": "531a9c09c360f720ff7ea60ce7b325a6b0dae688d08eb8ad161df98a6a13d907",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:0849c934dd9be042b787",
+      "mint_slug": "operators/trismegistus-md/edit-102",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        85,
+        85
+      ],
+      "prior_bytes": "7bc2d61680ded1e3ee04be4a313f03b6dfab5931e0ab8f2ab3a00f5269bf0430",
+      "span": [
+        125,
+        125
+      ],
+      "current_bytes": "421fbbb5e7b73e9207dc33562adeb7d38e0d965fb6a9beb3be0bc437886b5796",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:b0c4183eed53fab1ead7",
+      "mint_slug": "operators/trismegistus-md/edit-103",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        88,
+        88
+      ],
+      "prior_bytes": "113d7abc99e0b3a70d9566e710d6f321129cb22ec5511a12ec24688afffb61ba",
+      "span": [
+        128,
+        128
+      ],
+      "current_bytes": "a04088b6663257988ee4ae609094e582796d7efce619a63a4b321c068434e052",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:8f5d4d2bbf1601e23cfa",
+      "mint_slug": "operators/trismegistus-md/edit-104",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        103,
+        103
+      ],
+      "prior_bytes": "8ae60988b54e3900ffc355b4a8d2417c11f2c52c5975b5000798bbf33d32bf1f",
+      "span": [
+        143,
+        149
+      ],
+      "current_bytes": "ecfe03368739cb0924cf94dd5e097bd74b81455fb6300911652bceb62eeec489",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:9524fd4939e814c5cde0",
+      "mint_slug": "operators/trismegistus-md/edit-105",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        108,
+        109
+      ],
+      "prior_bytes": "227734901c8b71cb85047e8f51b7bc7d8470d672d5713e8142e66ce414594a94",
+      "span": [
+        154,
+        155
+      ],
+      "current_bytes": "c29bd08aa918234f800abacb7919548713f3bba2abd8f24efc45a8df19e686f5",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    },
+    {
+      "key": "br:60be046a477e5aab443c",
+      "mint_slug": "operators/trismegistus-md/edit-106",
+      "path": "trismegistus.md",
+      "prior_hunk": [
+        164,
+        164
+      ],
+      "prior_bytes": "a7083d9a92ad756a3f8c455becb91a8bd175a6b37eb00a742c8afee6b26c592c",
+      "span": [
+        210,
+        210
+      ],
+      "current_bytes": "ae0aa1e64a76513f1211aa7705adfd34202d4bf2781a3f458bf6b558cee7cd9c",
+      "operation": "replace",
+      "reason": "preserve feedback, require test-first descent and full admission"
+    }
+  ]
+}
