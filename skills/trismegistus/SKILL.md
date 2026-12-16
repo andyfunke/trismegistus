@@ -1,16 +1,16 @@
 ---
 name: trismegistus
-description: Use for Trismegistus, recursive code lowering, or software construction from obligations with upward counterexamples and selective repair. Start from a requirement, specification, pseudocode or existing implementation.
+description: Use for Trismegistus, Testgen, test-first lowering and bidirectional repair of software requirements, tests, pseudocode, implementation and joins.
 ---
 
-# Trismegistus
+# Trismegistus 0.5.0
 
 Read `references/trismegistus.md`. Begin from a software obligation. A prior implementation is optional.
 
 1. Activate hashkeys before reasoning. Capture the source and create or inherit the ledger. Pin keys and revisions in the index, node records and receipt associations. Use `scripts/trismegistus_hash.py` or equivalent. Mark temporary IDs UNHASHED if unavailable.
 2. Establish the requested endpoint, root promise, target, permissions, examples, adverse cases and finite shared allowance. Respect design-only and review-only requests.
-3. Lower into bounded child assignments. Name each parent’s remaining integration check. Share required interfaces. Keep ownership, dependency and change authority separate.
-4. Write the requested artifacts. For implementation work produce code and tests, execute available checks and capture observations. Report unexecuted checks explicitly.
+3. Run Testgen (§3.1). Derive discriminating executable expectations, permutations, exclusions, counterexamples and lawful variants from intended behavior. Return ambiguities upward. Freeze the test inventory and independent oracle before candidate pseudocode or code. Preserve retrospective status for existing implementations.
+4. Lower to the requested endpoint. Retain the parent join. Observe actual consumption and trace results backward. For test-only requests stop with tests and coverage. Triple Hecate handles general specification transformation when paired.
 5. Return evidence or a counterexample upward. Try to satisfy every child while violating the parent. When that succeeds, repair the decomposition. Distinguish a defective test, crossing, implementation, assignment and ambiguous goal. Never silently redefine the user's requirement.
 6. Send the smallest permitted correction down. Reopen affected readers, watched absences, joins and alternatives. Preserve supported results and each caller's continuation. Recheck the assembled root on current revisions.
-7. Return the artifacts, verification scope, evidence index and stop reason. An empty queue or exhausted allowance cannot establish fulfillment.
+7. Apply G1 Necessity, G2 Sufficiency, G3 Discrimination, G4 Composition, G5 Reconstruction and G6 Closure separately. Gate states are OPEN (untouched), PASS (established), FAIL (refuted), MISSING_EVIDENCE (examined but insufficiently supported) and STALE (lost currency). Require six current passes on one bounded claim. Preserve failed attempts and reopen affected consumers. NULLIFIED is a disposition after demonstrated absence of consequential meaning. Preserve a tombstone. Missing evidence or ambiguity never proves nullity. Return evidence, bounded coverage and stop reason. Follow §3 for all six judgments. A Testgen pass cannot qualify a product.

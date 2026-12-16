@@ -2,9 +2,9 @@
 
 > That which is derived from above must be independently recoverable from below.
 
-**Trismegistus is a code lowering operator.** Give it a software requirement and a target. It breaks the required behavior into implementable obligations, writes code and tests, then uses evidence from the running parts to check the assembled program. A child can also demonstrate that the parent assigned the wrong work.
+**Trismegistus lowers a promise and repairs the path back to it.** Testgen exercises the intended behavior before construction. A missing input, an undecidable expected result or a failed join sends a counterexample upward. Repair the smallest responsible premise within authority and recheck every affected consumer. Preserve the original objective.
 
-You can start with a single requirement. Existing code, pseudocode, tests and a prior ledger are optional.
+Start with a requirement alone. Request **Testgen only** to receive a frozen suite, expected outcomes, case coverage and outstanding ambiguities without product edits. See [the six judgments](trismegistus.md#six-judgments-on-one-claim).
 
 > Trismegistus, lower this requirement into Python and tests. Compute a shared answer once. Resume each waiting caller exactly once at its saved stage. Show a case where every local test passes and the assembled program still fails. Repair the responsible layer.
 
@@ -43,3 +43,7 @@ claude plugin install trismegistus@trismegistus
 For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md) and your software requirement.
 
 [Version compatibility](NOTICE.md)
+
+## Exercise Testgen
+
+Run `python3 examples/testgen.py` for the [bounded delivery inventory](examples/testgen.py). Its 32 ordered cases cover two distinct waiters, two stages per waiter, two revisions and two answers. It challenges the consuming callback and changes the inventory itself. The dispatcher predates this example. This is a retrospective demonstration.

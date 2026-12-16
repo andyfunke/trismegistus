@@ -1,6 +1,6 @@
 # Trismegistus · quick manual
 
-Use Trismegistus to turn required behavior into working code, or to repair a build whose pieces pass while the whole fails.
+**Trismegistus lowers a promise and repairs the path back to it.** Testgen exercises the intended behavior before construction. A missing input, an undecidable expected result or a failed join sends a counterexample upward. Repair the smallest responsible premise within authority and recheck every affected consumer. Preserve the original objective.
 
 **Start with one promise.** Name the target and any limits.
 
@@ -8,7 +8,7 @@ Use Trismegistus to turn required behavior into working code, or to repair a bui
 
 **Stop earlier if needed.**
 
-> Lower this spec through interfaces, test cases and pseudocode. Leave production files unchanged.
+> Run Testgen only. Derive a test for each consequential outcome, the closest failure and a lawful alternative. Freeze cases and identify what the promise leaves undecidable. Leave product files untouched.
 
 **Repair an existing build.**
 
@@ -19,3 +19,5 @@ Use Trismegistus to turn required behavior into working code, or to repair a bui
 **Resume** with the last snapshot, receipts, changed inputs and saved continuations. A fresh run needs only the requirement and target.
 
 [Worked example](README.md#why-recurse-upward) · [Specification](trismegistus.md)
+
+Apply G1 Necessity, G2 Sufficiency, G3 Discrimination, G4 Composition, G5 Reconstruction and G6 Closure separately. Gate states are OPEN (untouched), PASS (established), FAIL (refuted), MISSING_EVIDENCE (examined but insufficiently supported) and STALE (lost currency). Require six current passes on one bounded claim. Preserve failed attempts and reopen affected consumers. NULLIFIED is a disposition after demonstrated absence of consequential meaning. Preserve a tombstone. Missing evidence or ambiguity never proves nullity.

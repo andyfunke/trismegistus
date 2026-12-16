@@ -7,7 +7,7 @@
     {
       "name": "trismegistus",
       "source": "./",
-      "description": "Lower software requirements into code and tests. Return evidence and counterexamples upward to repair faulty assignments and integration."
+      "description": "Generate tests from intended behavior first. Lower toward working software, return counterexamples to faulty premises and recheck affected consumers."
     }
   ]
 }
