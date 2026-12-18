@@ -48,7 +48,14 @@ class Distribution(unittest.TestCase):
     def test_dependency_resolution(self):
         market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
         dependency = json.loads((skill / "supergit.json").read_text())
-        self.assertEqual(dependency, {"name": "supergit", "version": "^1.1.0"})
+        self.assertEqual(dependency, {"name": "supergit", "version": "^1.2.0"})
         self.assertEqual(plugin["dependencies"], [dict(dependency, marketplace="supergit")])
         self.assertEqual(market["plugins"][0]["dependencies"], plugin["dependencies"])
         self.assertEqual(market["allowCrossMarketplaceDependenciesOn"], ["supergit"])
+
+    def test_patch_convergence(self):
+        for path in (root / doc, skill / "SKILL.md"):
+            text = path.read_text("utf8")
+            for phrase in ("approved passing receipt", "exact tested object literal",
+                           "current branch", "verify both directions"):
+                self.assertIn(phrase, text)
