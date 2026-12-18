@@ -7,3 +7,5 @@ Use `skills/trismegistus/scripts/trismegistus_hash.py` for new work. The revisio
 Version 0.4 implements the software construction method described in *Bidirectional recursion*, edition 01 (15 December 2026). Its two examples adapt the delivery and selective update cases. The earlier blind reconstruction workflow is superseded. The examples test a finite model and in-memory observations only.
 
 Version 0.5.0 restores the six stable gate addresses from Bidirectional Recursion 02. OPEN now means untouched only. When migrating, inspect the old evidence before assigning MISSING_EVIDENCE. Preserve the original verdict and version.
+
+Version 0.6.0 delegates identity and revision computation to the separate [Supergit v1 package](https://github.com/andyfunke/supergit). Install the optional Python dependency from requirements.txt to use the legacy command. The original CLI, addresses and serialization label remain available.

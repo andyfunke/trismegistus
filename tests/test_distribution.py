@@ -35,3 +35,12 @@ class Distribution(unittest.TestCase):
         self.assertEqual(plugin["description"], marketplace["plugins"][0]["description"])
         self.assertIn(plugin["version"], (root / doc).read_text("utf8"))
         self.assertIn(plugin["version"], (skill / "SKILL.md").read_text("utf8"))
+
+    def test_supergit(self):
+        for path in (root / doc, skill / "SKILL.md"):
+            text = path.read_text("utf8")
+            self.assertIn("github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md", text)
+            self.assertNotIn("ecta:v1|", text)
+        for script in (skill / "scripts").glob("*.py"):
+            self.assertIn("from supergit.hashing import", script.read_text("utf8"))
+            self.assertNotIn("hashlib", script.read_text("utf8"))

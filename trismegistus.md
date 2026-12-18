@@ -25,7 +25,7 @@ Both workers can fulfill their assignments while the program violates its promis
 
 ## 1. Start from a software obligation
 
-Version 0.5.0 · Test-first bidirectional recursion
+Version 0.6.0 · Test-first bidirectional recursion
 
 Activate §2 before interpreting the input. Name the root promise, target language or repository, requested endpoint, allowed effects, acceptance examples, adverse cases, change authority and finite budget. Follow the user's requested endpoint. For implementation work, produce code and tests. Stop at interfaces, test design or pseudocode if requested. Existing code is a starting revision.
 
@@ -33,39 +33,11 @@ Distinguish **contains** (where a responsibility belongs), **depends on** (what 
 
 ## 2. Activate hashkeys before traversal
 
-A run MUST open the registry before interpreting inputs. Capture raw submissions first. On continuation, load the named parent snapshot, validate its manifest and reuse its identities, decisions, residuals and evidence. Record unavailable history as a gap. Never silently restart a continuation.
+Use the installed **Supergit v1** skill or read its [canonical doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md) before each pass. Supergit governs identity, revisions, receipts, correspondence and invalidation. If unavailable, mark integrity incomplete and keep results provisional. Capture the original submission before interpretation.
 
-Hashkeys serve two operational purposes.
+Freeze a separate inventory of original design obligations. Require each enumerated spec item to recover its exact design clause and each original clause to reach its enumeration. Keep derived instructions separate. Split or merge only with an authorized crosswalk. An equal count can hide a substitution. Before construction record intended symbol names. After construction resolve them against the captured AST. Trace each observation back through the pinned symbol and enumeration to the original. A shared symbol can serve several promises.
 
-- **Fidelity across transformations.** Preserve each source, extraction, derivation, reconstruction, comparison and ruling as a distinct record. A successor can test a proposed simplification against the original evidence and earlier counterexamples. Repeated summaries alone can gradually erase a constraint.
-- **Exact retrieval.** Put the literal key in the table of contents, the node header and every relation or receipt entry referring to that node. Each receipt has its own identity. Its ledger entry also names the subjects it supports or contradicts. Keep raw bytes unchanged. Resolve a search hit by matching the complete key and pinned revision, never by title, proximity or latest arrival.
-
-### Compatible identity scheme
-
-The complete identity scheme is defined here. The literal prefix `ecta:v1` preserves existing addresses. Preserve imported keys and record explicit crosswalks.
-
-```text
-identity = SHA256(UTF8("ecta:v1|" + namespace + "|" + kind + "|" + slug))
-key      = namespace + ":" + first 20 lowercase hex digits of identity
-revision = SHA256(canonical JSON payload bytes)
-receipt  = SHA256(exact captured bytes)
-```
-
-Use lowercase ASCII identifiers for namespace and kind and stable slash-separated lowercase semantic tokens for slug. Exclude position, current verdict and wording. Store the full identity digest and minting tuple. On a prefix collision retain the existing address, use the full digest for the newcomer and record the collision. For `trismegistus-json-v1` use compact UTF-8 JSON, recursively sorted object keys, unescaped Unicode without normalization, ordered arrays and no floats or nonfinite numbers. Keep the revision digest outside the payload.
-
-A snapshot selects one revision per effective key. Every relationship pins both endpoints as `key@revision`. Retain previous revisions, aliases, tombstones, source spans, runner exposure, capture limits, reasons and forward and reverse links. Separate candidate and effective views. Hashes check captured bytes against a trusted digest. They cannot establish authorship, execution or meaning. If hashing is unavailable, mark temporary IDs `UNHASHED` and limit results to provisional findings.
-
-### Computing hashes
-
-The optional helper `scripts/trismegistus_hash.py` uses Python 3.8+ and its standard library. From the skill directory run
-
-```bash
-python3 scripts/trismegistus_hash.py key demo obligation export/expired
-python3 scripts/trismegistus_hash.py receipt source.txt
-python3 scripts/trismegistus_hash.py revision claim.json
-```
-
-The first command returns `demo:a3496f998d659bf8fd3e`. Supply your own files for the other two or use `-` for standard input. For example, a claim payload can be `{"rule":"Reject expired links even for owners."}`. Do not normalize captured bytes. Reject duplicate JSON keys and ambiguous numeric representations in revision inputs. Existing valid v0.2 payloads retain their digest. Preserve the original serialization label on historical records. Verify imported bytes before reusing any decision.
+On a mismatch, retain the failing epoch. Follow the reverse links to the smallest responsible premise, repair within authority and lower again. Recheck the union of previous and current readers transitively. Carry unresolved work forward until checked. A clean index alone cannot pass any gate. Supply the Supergit reference alongside this document for standalone use.
 
 ## 3. Lower and return evidence
 

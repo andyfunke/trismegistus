@@ -27,20 +27,24 @@ Both workers can fulfill their assignments while the program violates its promis
 
 Run the [delivery example](examples/delivery.py) with `python3 examples/delivery.py`. It demonstrates the parent check on in-memory effects. The [dependency experiment](examples/reopen.py) checks selective recomputation against fresh results.
 
-## Standalone use
+## Supergit
 
-The skill includes its own specification and optional standard-library hashing utility. It needs no other skill, prior registry or service. A human or coding agent executes the method. The examples demonstrate particular checks.
+[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). Install its skill once alongside this one. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
+
+For the optional legacy Python commands, install the shared package in your virtual environment with `python3 -m pip install -r requirements.txt`.
 
 ## Install or use directly
 
 For Claude Code, install this repository as a plugin.
 
 ```bash
+claude plugin marketplace add andyfunke/supergit
+claude plugin install supergit@supergit
 claude plugin marketplace add andyfunke/trismegistus
 claude plugin install trismegistus@trismegistus
 ```
 
-For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md) and your software requirement.
+For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md), the Supergit reference and your software requirement.
 
 [Version compatibility](NOTICE.md)
 
