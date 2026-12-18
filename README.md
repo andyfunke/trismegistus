@@ -41,25 +41,23 @@ For Claude Code, install this repository as a plugin.
 claude plugin install trismegistus --marketplace andyfunke/supergit
 ```
 
-This installs Supergit if missing and shares it across both consumers in the same scope. For an existing `trismegistus@trismegistus` installation, keep that plugin ID. Register `andyfunke/supergit` with `claude plugin marketplace add`, refresh the original marketplace and rerun the original install command. Avoid enabling two copies of the consumer.
-
-**Codex project** · Run from the project root to install missing skills and maintain `skills-lock.json`.
+Enable **Auto-update** once in `/plugin → Marketplaces → supergit` for background updates. For an immediate native update, refresh the catalog and update this plugin.
 
 ```sh
-npx --yes github:andyfunke/supergit trismegistus
+claude plugin marketplace update supergit
+claude plugin update trismegistus@supergit
 ```
 
-**Update with Supergit** · Choose the command for your installation. The updater checks for the newest stable release compatible with both installed consumers. This release accepts Supergit 1.1.0 through the rest of 1.x.
+**Codex marketplace**
 
 ```sh
-# Codex project
-npx --yes github:andyfunke/supergit trismegistus --update
-
-# Claude Code
-npx --yes github:andyfunke/supergit trismegistus --update --claude
+codex plugin marketplace add andyfunke/supergit
+codex plugin add trismegistus@supergit
 ```
 
-Use Node 20+ and Git. Restart Claude Code after updating. A plain consumer-only update can leave Supergit behind. See [how paired updates work](https://github.com/andyfunke/supergit#update-a-dependent-skill).
+For subsequent updates, run `codex plugin marketplace upgrade supergit`.
+
+Each native package includes compatible Supergit files. Restart the client after updating. If you installed `trismegistus@trismegistus` or used a project-local installer, see the [one-time migration instructions](https://github.com/andyfunke/supergit#update-a-dependent-skill).
 
 For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md), the Supergit reference and your software requirement.
 
