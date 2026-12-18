@@ -49,6 +49,18 @@ This installs Supergit if missing and shares it across both consumers in the sam
 npx --yes github:andyfunke/supergit trismegistus
 ```
 
+**Update with Supergit** · Choose the command for your installation. The updater checks for the newest stable release compatible with both installed consumers. This release accepts Supergit 1.1.0 through the rest of 1.x.
+
+```sh
+# Codex project
+npx --yes github:andyfunke/supergit trismegistus --update
+
+# Claude Code
+npx --yes github:andyfunke/supergit trismegistus --update --claude
+```
+
+Use Node 20+ and Git. Restart Claude Code after updating. A plain consumer-only update can leave Supergit behind. See [how paired updates work](https://github.com/andyfunke/supergit#update-a-dependent-skill).
+
 For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md), the Supergit reference and your software requirement.
 
 [Version compatibility](NOTICE.md)
