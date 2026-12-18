@@ -29,7 +29,7 @@ Run the [delivery example](examples/delivery.py) with `python3 examples/delivery
 
 ## Supergit
 
-[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). Install its skill once alongside this one. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
+[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). The installers below bring in Supergit automatically. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
 
 For the optional legacy Python commands, install the shared package in your virtual environment with `python3 -m pip install -r requirements.txt`.
 
@@ -38,10 +38,15 @@ For the optional legacy Python commands, install the shared package in your virt
 For Claude Code, install this repository as a plugin.
 
 ```bash
-claude plugin marketplace add andyfunke/supergit
-claude plugin install supergit@supergit
-claude plugin marketplace add andyfunke/trismegistus
-claude plugin install trismegistus@trismegistus
+claude plugin install trismegistus --marketplace andyfunke/supergit
+```
+
+This installs Supergit if missing and shares it across both consumers in the same scope. For an existing `trismegistus@trismegistus` installation, keep that plugin ID. Register `andyfunke/supergit` with `claude plugin marketplace add`, refresh the original marketplace and rerun the original install command. Avoid enabling two copies of the consumer.
+
+**Codex project** · Run from the project root to install missing skills and maintain `skills-lock.json`.
+
+```sh
+npx --yes github:andyfunke/supergit trismegistus
 ```
 
 For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md), the Supergit reference and your software requirement.

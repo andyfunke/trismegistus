@@ -44,3 +44,9 @@ class Distribution(unittest.TestCase):
         for script in (skill / "scripts").glob("*.py"):
             self.assertIn("from supergit.hashing import", script.read_text("utf8"))
             self.assertNotIn("hashlib", script.read_text("utf8"))
+
+    def test_dependency_resolution(self):
+        market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
+        self.assertEqual(plugin["dependencies"], ["supergit@supergit"])
+        self.assertEqual(market["plugins"][0]["dependencies"], plugin["dependencies"])
+        self.assertEqual(market["allowCrossMarketplaceDependenciesOn"], ["supergit"])
