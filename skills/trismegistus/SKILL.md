@@ -3,7 +3,7 @@ name: trismegistus
 description: Use for Trismegistus, Testgen, test-first lowering and bidirectional repair of software requirements, tests, pseudocode, implementation and joins.
 ---
 
-# Trismegistus 0.6.0
+# Trismegistus 0.6.1
 
 Read `references/trismegistus.md`. Begin from a software obligation. A prior implementation is optional.
 

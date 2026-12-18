@@ -47,6 +47,8 @@ class Distribution(unittest.TestCase):
 
     def test_dependency_resolution(self):
         market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
-        self.assertEqual(plugin["dependencies"], ["supergit@supergit"])
+        dependency = json.loads((skill / "supergit.json").read_text())
+        self.assertEqual(dependency, {"name": "supergit", "version": "^1.1.0"})
+        self.assertEqual(plugin["dependencies"], [dict(dependency, marketplace="supergit")])
         self.assertEqual(market["plugins"][0]["dependencies"], plugin["dependencies"])
         self.assertEqual(market["allowCrossMarketplaceDependenciesOn"], ["supergit"])

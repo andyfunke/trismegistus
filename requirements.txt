@@ -1,1 +1,1 @@
-andyfunke-supergit @ git+https://github.com/andyfunke/supergit.git@v1.0.0
+andyfunke-supergit @ git+https://github.com/andyfunke/supergit.git@v1.1.0
