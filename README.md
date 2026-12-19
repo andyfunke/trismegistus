@@ -1,68 +1,114 @@
 # Trismegistus
 
-> That which is derived from above must be independently recoverable from below.
+Trismegistus is a method for turning a requirement into tests and code such that every decomposition of work is checked both downward (from the promise to the duties of each part) and upward (from observed behavior back to the claim that the promise held).
 
-**Trismegistus lowers a promise and repairs the path back to it.** Testgen exercises the intended behavior before construction. A missing input, an undecidable expected result or a failed join sends a counterexample upward. Repair the smallest responsible premise within authority and recheck every affected consumer. Preserve the original objective.
+It exists because ordinary tests can pass while the program still violates the requirement. A classic case: two callers are waiting for the same answer. The program resumes one of them twice and never resumes the other. Every test that only counts deliveries still passes.
 
-Start with a requirement alone. Request **Testgen only** to receive a frozen suite, expected outcomes, case coverage and outstanding ambiguities without product edits. See [the six judgments](trismegistus.md#six-judgments-on-one-claim).
+## The Bidirectional Check
 
-> Trismegistus, lower this requirement into Python and tests. Compute a shared answer once. Resume each waiting caller exactly once at its saved stage. Show a case where every local test passes and the assembled program still fails. Repair the responsible layer.
+Given a top-level promise \(P\), the method requires two directions of reasoning that must agree.
 
-## Why recurse upward?
+**Downward (requirement → duties).**  
+Decompose the work into components with explicit duties \(D_1, D_2, \ldots\). The decomposition is valid only if  
+\[
+D_1 \land D_2 \land \cdots \implies P.
+\]
+If there exists an execution in which every component satisfies its own duty yet \(P\) is false, the decomposition is incomplete. The duties must be strengthened until the implication holds.
 
-P is waiting at stage A. Q is waiting at stage F. The parent asks one worker to compute an answer and another to deliver it twice.
+**Upward (observations → claim).**  
+After an execution, the only evidence available is a set of observations \(O\). From \(O\) alone it must be possible to recover that the duties were fulfilled in a way that entails \(P\). If the recovery fails, the run does not support the claim that the promise held, even if aggregate counters look correct.
 
-| Effective resumptions | Two deliveries? | Each caller at its own stage? |
-|---|---|---|
-| P at A, Q at F | Yes | Yes |
-| Q at F, P at A | Yes | Yes |
-| P at A, P at A | Yes | No, Q never resumed |
-| P at F, Q at A | Yes | No, stages were swapped |
+The two directions meet at the same point: the duties that were written down must be exactly the duties that can be checked from the log.
 
-Both workers can fulfill their assignments while the program violates its promise. The duplicate trace travels back to the parent. The parent must require a match between the expected waiters and the actual resumptions. That corrected obligation goes back down to the interface, tests and delivery code. The answer computation stays intact.
+### Dispatcher Example (the canonical case)
 
-**Down** go bounded assignments. **Up** come implementations, observations and counterexamples. **Across** go the exact results and assumptions other components rely on. Builders share interfaces throughout.
+Promise \(P\): compute a shared answer once; resume every waiting caller exactly once at the step where that caller paused. Either caller may go first.
 
-[Quick manual](MAN.md) · [Operator specification](trismegistus.md) · [Skill](skills/trismegistus/SKILL.md)
+A weak decomposition that fails the downward check:
+- Calculator: produce the answer once.
+- Dispatcher: perform exactly two deliveries.
 
-Run the [delivery example](examples/delivery.py) with `python3 examples/delivery.py`. It demonstrates the parent check on in-memory effects. The [dependency experiment](examples/reopen.py) checks selective recomputation against fresh results.
+This admits an execution in which one caller is resumed twice and the other never. Aggregate counts match; \(P\) does not.
 
-## Supergit
+A sufficient decomposition:
+- Calculator: produce the answer once.
+- Dispatcher: for each waiting caller \(c\) that paused at step \(s\), resume \(c\) exactly once at step \(s\) with that answer.
 
-[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). The installers below bring in Supergit automatically. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
+**Upward recovery (the matching algorithm).**  
+From the execution log construct two collections:
 
-For the optional legacy Python commands, install the shared package in your virtual environment with `python3 -m pip install -r requirements.txt`.
+- Wait list \(W = \{(c_i, s_i)\}\) — each caller and the step at which it paused.
+- Resume list \(R = \{(c_j, s_j, a_j)\}\) — each resumption, the step at which it continued, and the answer it received.
 
-## Install or use directly
+A pairing is a bijection \(f: W \to R\) such that for every entry  
+\[
+f(c, s) = (c, s, a)
+\]
+where \(a\) is the computed answer. If such a bijection exists (both collections can be completely crossed off), then every waiter was resumed exactly once at its own pause point with the correct answer, and the promise held on this run. A missing caller leaves an element in \(W\); a duplicate leaves an element in \(R\).
 
-For Claude Code, install this repository as a plugin.
+The pairing is independent of scheduling order. The same matching is obtained regardless of which caller is resumed first.
 
-```bash
-claude plugin install trismegistus --marketplace andyfunke/supergit
+This is the literal bidirectional algorithm: downward, write duties that imply the promise; upward, recover a perfect matching from the log that witnesses those duties. Aggregate counters are insufficient because they discard the association between caller and pause step.
+
+## Testgen
+
+Before implementation, the agent must produce a test suite that distinguishes correct behavior from plausible failures of the upward check.
+
+For any claim “the answer was \(X\)”, the suite must include cases where \(X\) is false. A component that ignores the computed answer and always returns a constant must fail. The tests must also permit either waiter to be resumed first, so that order-dependent bugs are not masked by a fixed schedule.
+
+The resulting suite is the concrete form of the upward recovery: if the tests pass, the matching described above succeeds for every generated case.
+
+## Usage
+
+Give the agent a requirement of the form:
+
+> Write a dispatcher that computes a shared answer once. Resume each waiting caller exactly once at the step where it paused. Either caller may go first. Write the tests first and exhibit a bug that merely counting deliveries would miss.
+
+Request “Testgen only” to inspect the suite before any implementation is written. The agent will report what each test expects, what coverage is achieved, and which questions remain open.
+
+## Examples
+
+- `examples/delivery.py` — constructs the wait and resume lists and shows that a count of two deliveries is satisfied by both the correct pairing and the “wake one twice” failure. The matching distinguishes them.
+- `examples/testgen.py` — runs 32 cases against a correct dispatcher and against an always-yes dispatcher. The latter passes only the cases whose expected answer is yes.
+- `examples/reopen.py` — mutates a shared answer after the first delivery and shows that a second waiter must observe the new value (or the matching fails).
+
+```sh
+python3 examples/delivery.py
+python3 examples/testgen.py
+python3 examples/reopen.py
 ```
 
-Enable **Auto-update** once in `/plugin → Marketplaces → supergit` for background updates. For an immediate native update, refresh the catalog and update this plugin.
+## Installation
 
+Trismegistus is distributed as a plugin that depends on [Supergit](https://github.com/andyfunke/supergit). Supergit records the exact versions of the requirement, the code, and the test results so that the downward and upward artifacts remain paired.
+
+Restart the client after install or update.
+
+**Codex**
+```sh
+codex plugin marketplace add andyfunke/supergit
+codex plugin add trismegistus@supergit
+```
+Update: `codex plugin marketplace upgrade supergit`
+
+**Claude Code**
+```sh
+claude plugin install trismegistus --marketplace andyfunke/supergit
+```
+Enable auto-update under `/plugin → Marketplaces → supergit`, or update immediately with:
 ```sh
 claude plugin marketplace update supergit
 claude plugin update trismegistus@supergit
 ```
 
-**Codex marketplace**
+**Other skill loaders**  
+Attach `trismegistus.md` and the Supergit doctrine reference alongside the requirement. If the client loads `SKILL.md`, copy the entire `skills/trismegistus` directory.
 
-```sh
-codex plugin marketplace add andyfunke/supergit
-codex plugin add trismegistus@supergit
-```
+**Legacy / migration**  
+Older `trismegistus@trismegistus` or project-local installs: follow the one-time migration in the Supergit repository. Python-only usage requires `pip install -r requirements.txt` inside a virtual environment; see `NOTICE.md` for compatibility notes.
 
-For subsequent updates, run `codex plugin marketplace upgrade supergit`.
+## Specification
 
-Each native package includes compatible Supergit files. Restart the client after updating. If you installed `trismegistus@trismegistus` or used a project-local installer, see the [one-time migration instructions](https://github.com/andyfunke/supergit#update-a-dependent-skill).
+The full judgment rules (six ways a claim can be supported or refuted from a single run) are in [`trismegistus.md`](trismegistus.md). The short operational summary is in [`MAN.md`](MAN.md).
 
-For a skill loader that reads `SKILL.md`, copy the entire [trismegistus folder](skills/trismegistus), including its references and script. For an ordinary chat, attach [trismegistus.md](trismegistus.md), the Supergit reference and your software requirement.
-
-[Version compatibility](NOTICE.md)
-
-## Exercise Testgen
-
-Run `python3 examples/testgen.py` for the [bounded delivery inventory](examples/testgen.py). Its 32 ordered cases cover two distinct waiters, two stages per waiter, two revisions and two answers. It challenges the consuming callback and changes the inventory itself. The dispatcher predates this example. This is a retrospective demonstration.
+The method is complete when, for every requirement that is given to it, the duties written downward are exactly the duties that can be recovered upward by a finite check on the execution log.
