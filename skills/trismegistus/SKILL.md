@@ -17,6 +17,14 @@ For software patches, apply the Supergit approval contract before generating can
 6. Send the smallest permitted correction down. Reopen affected readers, watched absences, joins and alternatives. Preserve supported results and each caller's continuation. Recheck the assembled root on current revisions.
 7. Apply G1 Necessity, G2 Sufficiency, G3 Discrimination, G4 Composition, G5 Reconstruction and G6 Closure separately. A judge is read-only: it reports and changes nothing, and any repair goes to a different worker. Where the host compiles a code-first build, judge once, at the end. Gate states are OPEN (untouched), PASS (established), FAIL (refuted), MISSING_EVIDENCE (examined but insufficiently supported) and STALE (lost currency). Require six current passes on one bounded claim. Preserve failed attempts and reopen affected consumers. NULLIFIED is a disposition after demonstrated absence of consequential meaning. Preserve a tombstone. Missing evidence or ambiguity never proves nullity. Return evidence, bounded coverage and stop reason. Follow §3 for all six judgments. A Testgen pass cannot qualify a product.
 
+## TestGen release obligation
+
+In Chiron and Horus, preserve every retained feature case and every root integration
+case with its writer, test, matching witness, revision and actual execution evidence.
+Include all concrete input IDs under oracle reduction. Horus reruns the Born checks
+and requires false-battery before delivery. A writer cannot supply a release PASS.
+Missing evidence keeps release open.
+
 ## CC-01.1 · Recover convergence
 Continue ordinary productive correction locally. At a confirmed cycle or settled loss of progress, emit convergence_frame with the original promise, protected controls, current claim and evidence revisions, exact caller and attempt, failed approaches, predictions, counterexamples, pending judgments, resources and obstruction ancestry. Keep the obligation open. Preserve independent defect evidence for diagnosis. In the constellation Horus obtains Ada's program and returns the actual effect. Standalone, perform the same authorized handoff when bound, otherwise return the frame to the caller as unqualified. Do not invent a recovery.
 
