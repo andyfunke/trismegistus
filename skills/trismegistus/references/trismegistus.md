@@ -158,34 +158,34 @@ A count hides substitutions. A set hides extra duplicates. This check assumes a 
 
 ### Worked lookup across two passes
 
-This is a slice of a ledger. Each reference below is a literal key followed by `@` and its full revision digest. Search for `demo:a3496f998d659bf8fd3e` to recover the rule and both relationships, even after the section title changes.
+This is a slice of a ledger. Each reference below is a literal key followed by `@` and its full revision digest. Search for `demo:10012001000000000000` to recover the rule and both relationships, even after the section title changes.
 
 **Table of contents · snapshot S2**
 
 | Subject | Selected revision |
 |---|---|
-| Expiry rule | `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` |
-| Policy receipt | `demo:6afaff5b6aac8be5a0b6@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2` |
-| Owner case | `demo:9323847493be6fcf4553@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` |
+| Expiry rule | `demo:10012001000000000000@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` |
+| Policy receipt | `demo:10022001000000000000@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2` |
+| Owner case | `demo:e0015001700100000000@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` |
 
 **Nodes**
 
-Each line below a reference is the exact canonical JSON payload, without a trailing newline. Mint each key with namespace `demo` and the indicated kind and slug.
+Each line below a reference is the exact canonical JSON payload, without a trailing newline. The key says where the node sits: the rule is piece 1 of section 1, the receipt piece 1 of section 2, the case test 1 of step 1 of epoch 1.
 
-- `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` · `obligation export/expired`
+- `demo:10012001000000000000@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` · the expiry rule
 
   `{"rule":"Reject expired links even for owners."}`
-- `demo:6afaff5b6aac8be5a0b6@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2` · `receipt export/policy`
+- `demo:10022001000000000000@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2` · the policy receipt
 
   `{"byte_length":37,"receipt_sha256":"08eef16c2b44d649ae8ed8f6e337b65c18222b0c9d475736698f93c40762a881"}`
-- `demo:9323847493be6fcf4553@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` · `test export/expired`
+- `demo:e0015001700100000000@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` · the owner case
 
   `{"expected":"reject","expired":true,"owner":true}`
 
 **Receipt and relation index**
 
-- S1 · `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` extracted from `demo:6afaff5b6aac8be5a0b6@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2`, bytes [0, 37). Raw UTF-8 capture, no newline, is `Reject expired links even for owners.`
-- S2 · `demo:9323847493be6fcf4553@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` exercises `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308`. The test defines an expected result. Execution evidence would require its own receipt.
+- S1 · `demo:10012001000000000000@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` extracted from `demo:10022001000000000000@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2`, bytes [0, 37). Raw UTF-8 capture, no newline, is `Reject expired links even for owners.`
+- S2 · `demo:e0015001700100000000@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` exercises `demo:10012001000000000000@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308`. The test defines an expected result. Execution evidence would require its own receipt.
 
 The first pass extracted the rule. The second lowered it to a test. A later proposal to merge all expiry tests into one non-owner case loses the only check for an owner exemption. Follow the test back to the rule and the original receipt before accepting that merge. Retain the rejected proposal and the uncovered case so the next pass knows what a cheaper replacement must demonstrate.
 
