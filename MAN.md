@@ -1,6 +1,8 @@
-# Trismegistus · quick manual
+# Megistus · quick manual
 
-**Trismegistus lowers a promise and repairs the path back to it.** Testgen exercises the intended behavior before construction. A missing input, an undecidable expected result or a failed join sends a counterexample upward. Repair the smallest responsible premise within authority and recheck every affected consumer. Preserve the original objective.
+Use either `Megistus` or `Trismegistus` with the same instructions.
+
+**Megistus lowers a promise and repairs the path back to it.** Testgen exercises the intended behavior before construction. A missing input, an undecidable expected result or a failed join sends a counterexample upward. Repair the smallest responsible premise within authority and recheck every affected consumer. Preserve the original objective.
 
 **Start with one promise.** Name the target and any limits.
 

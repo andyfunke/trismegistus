@@ -1,6 +1,10 @@
-# Trismegistus
+# Megistus
 
-Trismegistus is a method for turning a requirement into tests and code such that every decomposition of work is checked both downward (from the promise to the duties of each part) and upward (from observed behavior back to the claim that the promise held).
+**Megistus** and **Trismegistus** invoke the same procedure. Both [megistus](https://github.com/andyfunke/megistus) and [trismegistus](https://github.com/andyfunke/trismegistus) reach this repository.
+
+With both skill directories installed, use `$megistus` or `$trismegistus` in Codex. The Claude plugin retains its existing namespace and exposes `/trismegistus:megistus` and `/trismegistus:trismegistus`. The installation identifier stays `trismegistus` for compatibility. Older packages containing only the original skill need an update.
+
+Megistus is a method for turning a requirement into tests and code such that every decomposition of work is checked both downward (from the promise to the duties of each part) and upward (from observed behavior back to the claim that the promise held).
 
 It exists because ordinary tests can pass while the program still violates the requirement. A classic case: two callers are waiting for the same answer. The program resumes one of them twice and never resumes the other. Every test that only counts deliveries still passes.
 
@@ -102,7 +106,7 @@ claude plugin update trismegistus@supergit
 ```
 
 **Other skill loaders**  
-Attach `trismegistus.md` and the Supergit doctrine reference alongside the requirement. If the client loads `SKILL.md`, copy the entire `skills/trismegistus` directory.
+Attach `trismegistus.md` and the Supergit doctrine reference alongside the requirement. If the client loads `SKILL.md`, copy both `skills/megistus` and `skills/trismegistus` as sibling directories to enable both commands. Each also works independently.
 
 **Legacy / migration**  
 Older `trismegistus@trismegistus` or project-local installs: follow the one-time migration in the Supergit repository. Python-only usage requires `pip install -r requirements.txt` inside a virtual environment; see `NOTICE.md` for compatibility notes.
